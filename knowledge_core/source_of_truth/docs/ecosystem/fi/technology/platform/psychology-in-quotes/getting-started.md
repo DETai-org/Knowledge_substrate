@@ -73,3 +73,25 @@ Lähetys voi olla tilassa `pending`, `failed` tai `uncertain`. Jos tulosta ei ol
 **Älä julkaise toisten henkilötietoja, terveystietoja tai tilien salaisia tunnuksia sitaateissa tai tukipyynnöissä.** [Käyttöehdot](https://detai-x.com/fi/technology/platform/psychology-in-quotes/terms) · [Tietosuoja](https://detai-x.com/fi/technology/platform/psychology-in-quotes/privacy).
 
 [← Yleiskatsaus](index.md) · [Kokoelma ja tilaustasot →](collection-and-plans.md)
+
+## Hyvä alku -saavutus {#good-start}
+
+Saat saavutuksen suorittamalla nämä kolme vaihetta. Voit seurata edistymistäsi sivulla [Palkinnot ja lahjat](https://detai-x.com/fi/account/gifts).
+
+### Luo DETai Account tai kirjaudu sisään {#create-good-start-account}
+
+[Luo DETai Account](https://detai-x.com/fi/signup) tai [kirjaudu sisään](https://detai-x.com/fi/login), jos sinulla on jo tili.
+
+### Yhdistä DETai Account PiQ:hun {#link-good-start-account}
+
+Avaa [PiQ Telegramissa](https://t.me/DET_psy_in_quotes_bot) ja aloita yhdistäminen asetuksista. [Yhdistä Telegram DETai-tiliisi](../detai-account/index.md#connect-telegram) ja palaa PiQ:hun. Jos **Tarkista yhteys** on näkyvissä, valitse se.
+
+### Tilaa neljä kanavaa {#subscribe-to-channels}
+
+Tilaa samalla Telegram-tilillä viralliset DETai-kanavat: [Русский](https://t.me/detai_ru), [English](https://t.me/detai_en), [Deutsch](https://t.me/detai_de) ja [Suomi](https://t.me/detai_fi). Myös aiemmat tilaukset lasketaan mukaan. Archivarius tarkistaa ne automaattisesti, ja edistyminen päivittyy vahvistuksen jälkeen.
+
+### Lunasta palkinto {#claim-reward}
+
+1. Avaa [Omat palkinnot](https://detai-x.com/fi/account/gifts?tab=rewards).
+2. Valitse **Vapaavalintainen kirja** -kortissa **Hyväksy ΨTunesissa** ja vahvista hyväksyntä.
+3. Valitse saatavilla oleva äänikirja ΨTunesin maailmankokoelmasta. Kirja ilmestyy kirjastoosi vahvistuksen jälkeen.
