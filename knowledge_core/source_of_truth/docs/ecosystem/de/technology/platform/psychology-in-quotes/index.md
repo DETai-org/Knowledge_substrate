@@ -76,3 +76,7 @@ In ΨTunes können PsyTok für Erwerb, Vorbereitung und weitere zulässige koste
 ΨTunes ist das Hörbuch- und Podcastmodul von Psychology in Quotes, veröffentlicht mit Version 2.0. Es verbindet Lesen, Hören, Lesezeichen und Zitate mit Quellenbezug. Verfügbarkeit hängt von Rechten, Tarif und Anwendung ab. [ΨTunes — Bücher und Podcasts](psi-tunes/index.md).
 
 [Textnavigation für AI-Assistenten (llms.txt)](llms.txt)
+
+## PiQ-Erfolge und Belohnungen
+
+[Erfolge erreichen und Belohnungen erhalten](achievements/index.md) — praktische Schritte und Fortschritt. Die Verfügbarkeit bestimmt das Produkt.

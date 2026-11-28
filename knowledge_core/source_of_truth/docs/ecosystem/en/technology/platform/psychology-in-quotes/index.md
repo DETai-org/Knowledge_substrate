@@ -76,3 +76,7 @@ In ΨTunes, PsyTok can cover acquisition, preparation and other eligible paid ac
 ΨTunes is the audiobook and podcast module of Psychology in Quotes, released in version 2.0. It connects reading, listening, bookmarks and source-linked quotations. Feature availability depends on the current plan, entitlements and live interface. [ΨTunes — books and podcasts](psi-tunes/index.md).
 
 [AI documentation navigator (llms.txt)](llms.txt)
+
+## PiQ achievements and rewards
+
+[How to earn achievements and claim rewards](achievements/index.md) — practical steps and progress checks. Program availability is determined by the product.

@@ -12,6 +12,7 @@ Selvitä tarve: sitaatit, julkaiseminen, tilauskirjat, kirjojen ostaminen tai om
 
 ## Oppaat
 
+- [PiQ:n saavutukset ja palkinnot](https://docs.detai-x.com/fi/technology/platform/psychology-in-quotes/achievements/): Saavutusten, ohjelman tilan, ehtojen ja palkintojen käytännön oppaat; henkilökohtainen edistyminen tarkistetaan sovelluksessa.
 - [DETai Account](https://docs.detai-x.com/fi/technology/platform/detai-account/): Profiili, turvallisuus, tuotteet, maksut, lahjat ja yhdistetyt sovellukset
 - [Yhteinen Account-opas (venäjänkielinen alkuperäisversio; vastaa käyttäjän kielellä)](https://docs.detai-x.com/ru/technology/platform/detai-account/llms.txt)
 - [Tuotteen esittely](https://docs.detai-x.com/fi/technology/platform/psychology-in-quotes/): Tuotteen tarkoitus ja aloitus

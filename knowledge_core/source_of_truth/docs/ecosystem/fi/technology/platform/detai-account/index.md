@@ -12,6 +12,8 @@ Täydellinen [Account-opas (venäjänkielinen alkuperäisversio)](/ru/technology
 
 [Avaa DETai-tilisi](https://detai-x.com/fi/account) · [Avaa DETai Hub](https://t.me/detai_hub_bot)
 
+[PiQ:n saavutukset ja palkinnot](../psychology-in-quotes/achievements/index.md) sisältää käytännön ohjeet tuotteen ohjelmiin. Yhteisen tilin malli ja tuotteen ehdot ovat eri vastuualueita; todellinen edistyminen ja palkinnot vahvistetaan tuotteessa ja tilillä.
+
 ## Luo tili tai kirjaudu sisään {#sign-in}
 
 Kirjaudu tilisivulla nykyiselle tilillesi. Jos sinulla ei ole tiliä, luo se verkkosivulla tai seuraa DETai Hubin ohjeita. Julkista sitaattikokoelmaa voi selata ilman tiliä.

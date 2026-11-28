@@ -12,6 +12,8 @@ Der vollständige [Account-Leitfaden (russische Originalfassung)](/ru/technology
 
 [DETai-Konto öffnen](https://detai-x.com/de/account) · [DETai Hub öffnen](https://t.me/detai_hub_bot)
 
+[PiQ-Erfolge und Belohnungen](../psychology-in-quotes/achievements/index.md) enthält praktische Anleitungen zu Produktprogrammen. Das gemeinsame Account-Modell und die Produktkriterien haben unterschiedliche Zuständigkeiten; tatsächlicher Fortschritt und Belohnungen werden im Produkt und Account bestätigt.
+
 ## Konto erstellen oder anmelden {#sign-in}
 
 Melde dich im Kontobereich mit deinem bestehenden Konto an. Wenn du noch kein Konto hast, kannst du es auf der Website erstellen oder der Einladung in DETai Hub folgen. Den öffentlichen Zitatkatalog kannst du ohne Konto ansehen.

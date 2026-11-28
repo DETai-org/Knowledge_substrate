@@ -11,10 +11,10 @@ classification:
   audiences: [public, product, developers, support, agents]
 descriptive:
   id: detai-platform-detai-e2-brand-psychology-in-quotes-index
-  version: v4
+  version: v5
   status: active
   date_ymd: 2026-06-12
-  date_update: 2026-11-22
+  date_update: 2026-11-28
 governance:
   canonicality: canonical
   visibility: public
@@ -104,3 +104,7 @@ Psychology in Quotes работает в Telegram и на сайте Platform DE
 ΨTunes — аудиокнижный и подкастный модуль Psychology in Quotes, выпущенный в составе версии 2.0. Он объединяет чтение, прослушивание, закладки и создание цитат с привязкой к источнику. Доступность конкретных функций определяется тарифом, правами и интерфейсом приложения. [ΨTunes — книги и подкасты](psi-tunes/index.md).
 
 [Текстовый навигатор для AI-ассистентов (llms.txt)](llms.txt)
+
+## Достижения и награды PiQ
+
+[Как получить достижения и награды](achievements/index.md) — условия, пошаговые действия и проверка прогресса. Доступность программы определяет продукт.
