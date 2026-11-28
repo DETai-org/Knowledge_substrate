@@ -9,11 +9,19 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/gift-o
 
 [← PiQ:n saavutukset](index.md)
 
-Arvon jakaminen voi avata muille uusia mahdollisuuksia. Lahjojen lahja tunnistaa PiQ-käyttäjien välillä loppuun saatetut kirjalahjat.
+## Motto {#tagline}
+
+Arvo kasvaa, kun sitä jaetaan.
+
+## Tietoa saavutuksesta {#description}
+
+Lahjojen lahja tunnistaa PiQ-käyttäjien välillä loppuun saatetut kirjalahjat.
+
+## Ohjelman tila {#program-status}
 
 **Tila: valmistelussa.** Laskuri ja palkinto otetaan käyttöön erikseen. Valmistelun aikana annettuja lahjoja ei lasketa takautuvasti. Tarkista ohjelman tila.
 
-## Anna kirja lahjaksi {#gift-completed}
+## Anna kirja, jonka käyttöoikeuden vastaanottaja aktivoi {#gift-completed}
 
 1. Avaa tilisi [ΨTunesissa PiQ:n kautta](https://t.me/DET_psy_in_quotes_bot), kun Pro-tilaus on voimassa.
 2. Valitse lahjatoiminnossa sallittu kirja kirjastostasi: ostettu kirja tai valmis oma teos, jos lahjoittaminen on sallittu. Tilauskirja, saatu lahja tai palkinto ei itsessään anna oikeutta lahjoittaa kirjaa edelleen.
@@ -29,8 +37,16 @@ Lähettäjä säilyttää oman käyttöoikeutensa. Tarkista todellinen hinta ja 
 
 Ohjelman aktivoiduttua jokainen sallittu, toteutunut käyttäjien välinen kirjalahja nostaa lähettäjän tasoa. Ekosysteemin lahjoja, vastaanotettuja palkintoja ja keskeneräisiä toimia ei lasketa. Saavutetut tasot säilyvät. [Tarkista edistyminen](index.md#where-to-find).
 
-## Viidennen tason palkinto {#claim-reward}
+## Viidennen tason palkinto {#reward-description}
 
-Valmisteltu palkinto on Pjotr Kropotkinin yksinoikeudellinen äänikirja *Mutual Aid: A Factor of Evolution* (keskinäinen apu evoluution tekijänä). Palkinto voi odottaa toimituksellista valmistumista. Varattu palkinto ei vielä ole käyttöoikeus. Kun oikeus on myönnetty, kirja näkyy kirjastossa. Älä toista lahjoitusta epäselvän tilan ratkaisemiseksi.
+Viidennellä tasolla: Pjotr Kropotkinin yksinoikeudellinen äänikirja Mutual Aid: A Factor of Evolution (keskinäinen apu evoluution tekijänä).
+
+### Näin lunastat palkinnon {#claim-reward}
+
+Palkinto voi odottaa toimituksellista valmistumista. Varattu palkinto ei vielä ole käyttöoikeus. Kun oikeus on myönnetty, kirja näkyy kirjastossa. Älä toista lahjoitusta epäselvän tilan ratkaisemiseksi.
 
 [Muut saavutukset](index.md).
+
+## Onnittelut saavutuksesta {#congratulations}
+
+Onnittelut uudesta tasosta! Olet jakanut jotakin arvokasta toisen ihmisen kanssa. Olkoon tämä lahja uusien löytöjen alku.

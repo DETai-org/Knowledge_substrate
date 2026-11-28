@@ -9,7 +9,15 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 [← PiQ:n saavutukset](index.md)
 
-Varjossa voi olla vielä löytämätöntä potentiaalia. ΨTunesin monitasoinen ohjelma tunnistaa kirjojen parissa tehdyt toimet ja luovan työn, ei psykologisia ominaisuuksia.
+## Motto {#tagline}
+
+Varjossa piilee potentiaalia.
+
+## Tietoa saavutuksesta {#description}
+
+Varjossa voi olla vielä löytämätöntä potentiaalia. ΨTunesin monitasoinen ohjelma tunnistaa kirjojen parissa tehdyt toimet ja luovan työn, ei psykologisia ominaisuuksia. Saavutettu taso määrittää pääsyn ShadeTunes-kokoelman vastaavaan osaan.
+
+## Ohjelman tila {#program-status}
 
 **Tila:** tarkista saatavuus [saavutusnäkymästä](index.md#where-to-find). Alla ovat valmistellut ehdot.
 
@@ -25,7 +33,7 @@ Avaa käytettävissä oleva kokonainen äänikirja ΨTunesissa ja kuuntele se lo
 
 [Aloita kuuntelu](../psi-tunes/listening.md#first-listen).
 
-### Voimassa oleva Plus- tai Pro-tilaus {#subscription-active}
+### Pidä Plus- tai Pro-tilaus voimassa {#subscription-active}
 
 Tarkista aktiivinen tilauksesi. Free voi riittää tavalliseen käyttöön; Plus/Pro on tämän ohjelman ensimmäisen tason ehto.
 
@@ -33,13 +41,13 @@ Tarkista aktiivinen tilauksesi. Free voi riittää tavalliseen käyttöön; Plus
 
 ## Seuraavat tasot {#next-levels}
 
-### Uusi vahvistettu teko {#unique-shade-action}
+### Osta ShadeTunes-kirja tai viimeistele oma äänikirja {#unique-shade-action}
 
 Osta ensimmäisen tason jälkeen uusi sallittu ShadeTunes-kirja tai viimeistele oma äänikirja. Maksun aloittaminen, tekstin tuonti tai ääninäyte ei ole valmis tulos.
 
 [Lisää materiaalia ja valmistele ääni](../psi-tunes/import.md).
 
-### Odotusaika {#cooldown}
+### Odota seuraavaa mahdollista tasoa {#cooldown}
 
 Valmisteltujen sääntöjen mukaan taso voi nousta enintään kerran 30 päivässä. Vahvistetut teot voivat odottaa seuraavaa nousua. Tarkista edistyminen ja päivämäärä sovelluksesta. Saman tapahtuman toistuva toimitus ei anna uutta tasoa.
 
@@ -48,3 +56,7 @@ Valmisteltujen sääntöjen mukaan taso voi nousta enintään kerran 30 päiväs
 Tasot avaavat vastaavat osat ShadeTunesin luettelosta sallittujen kirjojen tarkastelua ja hankkimista varten. Kaikkia kirjoja ei anneta ilmaiseksi. PiQ vahvistaa todellisen käyttöoikeuden. Tilauksen vaihtaminen ei yksin poista saavutettua tasoa tai pysyvästi hankittuja oikeuksia. Uudet hankinnat riippuvat voimassa olevista ehdoista ja saatavuudesta.
 
 [Tarkista edistyminen](index.md#where-to-find).
+
+## Onnittelut saavutuksesta {#congratulations}
+
+Olet ottanut uuden askeleen kohti itsetuntemusta. Olkoon se, mikä aiemmin jäi varjoon, uusien mahdollisuuksien lähde.

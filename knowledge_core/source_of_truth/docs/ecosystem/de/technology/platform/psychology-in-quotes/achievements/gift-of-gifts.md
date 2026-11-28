@@ -9,11 +9,19 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/gift-o
 
 [← PiQ-Erfolge](index.md)
 
-Wer Werte teilt, kann anderen neue Möglichkeiten eröffnen. Geschenk der Geschenke würdigt tatsächlich abgeschlossene Buchgeschenke zwischen PiQ-Nutzern.
+## Leitsatz {#tagline}
+
+Wert wächst, wenn man ihn teilt.
+
+## Über den Erfolg {#description}
+
+Geschenk der Geschenke würdigt tatsächlich abgeschlossene Buchgeschenke zwischen PiQ-Nutzern.
+
+## Programmstatus {#program-status}
 
 **Status: in Vorbereitung.** Zähler und Belohnung werden gesondert aktiviert. Geschenke während der Vorbereitung werden nicht rückwirkend gezählt. Maßgeblich ist der aktuelle Status.
 
-## Ein Buch verschenken {#gift-completed}
+## Ein Buch verschenken, dessen Recht der Empfänger aktiviert {#gift-completed}
 
 1. Öffne dein Konto in [ΨTunes über PiQ](https://t.me/DET_psy_in_quotes_bot) mit aktivem Pro-Abonnement.
 2. Wähle im Geschenkprozess ein zulässiges Buch aus deiner Bibliothek: ein gekauftes Buch oder ein fertiges eigenes Werk, soweit erlaubt. Ein Abonnement-Buch, empfangenes Geschenk oder eine Belohnung erlaubt nicht allein die Weitergabe.
@@ -29,8 +37,16 @@ Der Absender behält seinen Zugang zum Buch. Preis und verfügbarer Geschenkplat
 
 Nach Aktivierung erhöht jedes zulässige, abgeschlossene Buchgeschenk zwischen Nutzern die Stufe des Absenders. Geschenke des Ökosystems, empfangene Belohnungen und unvollständige Vorgänge zählen nicht. Erreichte Stufen bleiben erhalten. [Fortschritt prüfen](index.md#where-to-find).
 
-## Belohnung der fünften Stufe {#claim-reward}
+## Belohnung der fünften Stufe {#reward-description}
 
-Das vorbereitete Programm sieht ein exklusives Hörbuch von Peter Kropotkin vor: *Gegenseitige Hilfe in der Tier- und Menschenwelt* (*Mutual Aid: A Factor of Evolution*). Die Belohnung kann auf redaktionelle Fertigstellung warten. Eine Vormerkung ist noch kein Zugriffsrecht. Nach Anwendung erscheint das Buch in deiner Bibliothek. Wiederhole keine Geschenkoperation, nur um einen unklaren Status zu beheben.
+Auf Stufe fünf: ein exklusives Hörbuch von Peter Kropotkin, Gegenseitige Hilfe in der Tier- und Menschenwelt (Mutual Aid: A Factor of Evolution).
+
+### So erhältst du die Belohnung {#claim-reward}
+
+Die Belohnung kann auf redaktionelle Fertigstellung warten. Eine Vormerkung ist noch kein Zugriffsrecht. Nach Anwendung erscheint das Buch in deiner Bibliothek. Wiederhole keine Geschenkoperation, nur um einen unklaren Status zu beheben.
 
 [Weitere Erfolge](index.md).
+
+## Glückwunsch beim Erreichen des Erfolgs {#congratulations}
+
+Glückwunsch zur neuen Stufe! Du hast etwas Wertvolles mit einem anderen Menschen geteilt. Möge dieses Geschenk der Beginn neuer Entdeckungen sein.

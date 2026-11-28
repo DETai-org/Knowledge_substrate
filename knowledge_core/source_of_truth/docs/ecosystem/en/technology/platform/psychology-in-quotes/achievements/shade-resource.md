@@ -9,7 +9,15 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 [← PiQ achievements](index.md)
 
-The shadow can contain undiscovered potential rather than simply being an obstacle. This leveled ΨTunes program recognizes book-related activity and creative work, not psychological traits.
+## Tagline {#tagline}
+
+There is potential hidden in the shadow.
+
+## About the achievement {#description}
+
+The shadow can contain undiscovered potential rather than simply being an obstacle. This leveled ΨTunes program recognizes book-related activity and creative work, not psychological traits. The earned level determines access to the corresponding part of the ShadeTunes collection.
+
+## Program status {#program-status}
 
 **Status:** check the [achievement interface](index.md#where-to-find) for availability of the program and ShadeTunes. The following are the prepared conditions.
 
@@ -33,13 +41,13 @@ Check your active plan. Free can still be sufficient for ordinary product use; P
 
 ## Further levels {#next-levels}
 
-### Complete a new verified action {#unique-shade-action}
+### Buy a ShadeTunes book or finish creating your own audiobook {#unique-shade-action}
 
 After level one, purchase a new eligible ShadeTunes book or finish creating your own audiobook. Starting payment, importing text or a voice sample is not a completed result.
 
 [Add material and prepare audio](../psi-tunes/import.md).
 
-### Wait for the next eligible level {#cooldown}
+### Wait until the next level is available {#cooldown}
 
 The prepared rules permit an increase no more than once every 30 days. Verified actions may queue for the next increase. Check your progress and date in the interface. Repeated delivery of a fact does not create another level.
 
@@ -48,3 +56,7 @@ The prepared rules permit an increase no more than once every 30 days. Verified 
 Levels unlock access to corresponding parts of the ShadeTunes catalog, allowing you to view and acquire eligible books rather than giving all books away for free. PiQ checks actual access. A change of subscription does not by itself revoke an earned level or permanent acquired rights. New acquisitions depend on the program and current availability.
 
 [Check progress](index.md#where-to-find).
+
+## Congratulations upon earning the achievement {#congratulations}
+
+You have taken another step toward self-discovery. May what once remained in the shadow become a source of new possibilities.

@@ -9,11 +9,19 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/gift-o
 
 [← PiQ achievements](index.md)
 
-Sharing value can open new possibilities for others. Gift of Gifts recognizes completed book gifts between PiQ users.
+## Tagline {#tagline}
+
+Value grows when it is shared.
+
+## About the achievement {#description}
+
+Gift of Gifts recognizes completed book gifts between PiQ users.
+
+## Program status {#program-status}
 
 **Status: in preparation.** The counter and reward are enabled separately. Do not expect gifts made during preparation to count retroactively. Check the live program status.
 
-## Give a book {#gift-completed}
+## Give a book whose rights the recipient activates {#gift-completed}
 
 1. Open your account in [ΨTunes through PiQ](https://t.me/DET_psy_in_quotes_bot) with an active Pro subscription.
 2. In the gifting flow, choose an eligible book from your library: a purchased book or a finished personal work if permitted. A subscription selection, a received gift or a reward does not by itself permit re-gifting.
@@ -29,8 +37,16 @@ The sender retains their own book access. Check the actual cost and available gi
 
 Once the program is active, each eligible completed user-to-user book gift increases the sender's level. Ecosystem gifts, receiving rewards and incomplete operations do not count. Earned levels remain. [Check progress](index.md#where-to-find), not the number of links sent.
 
-## Level-five reward {#claim-reward}
+## Level-five reward {#reward-description}
 
-The prepared program reserves an exclusive audiobook of Peter Kropotkin's *Mutual Aid: A Factor of Evolution*. The reward may await editorial readiness; a reserved promise is not an applied right. Once applied, the book appears in your library. Do not repeat gifting just to resolve an uncertain status.
+At level five: an exclusive audiobook of Peter Kropotkin's Mutual Aid: A Factor of Evolution.
+
+### How to claim the reward {#claim-reward}
+
+The reward may await editorial readiness; a reserved promise is not an applied right. Once applied, the book appears in your library. Do not repeat gifting just to resolve an uncertain status.
 
 [Other achievements](index.md).
+
+## Congratulations upon earning the achievement {#congratulations}
+
+Congratulations on reaching a new level! You have shared something valuable with another person. May this gift be the beginning of new discoveries.
