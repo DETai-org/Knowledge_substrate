@@ -63,7 +63,7 @@ translation_of: /ru/technology/platform/psychology-in-quotes/getting-started/
 | 需求 | 路径 |
 | --- | --- |
 | 切换界面语言 | 设置 → 界面语言 |
-| 查看限额 | 设置 / 我的权限 |
+| 查看限额 | 设置 / 我的订阅 |
 | 查找自己创建的内容 | 我的收藏 → 我的语录 |
 | 查找已获取的内容 | 我的收藏 → 已获取 |
 | 查看发送成功或失败记录 | 我的发布记录 |
@@ -73,3 +73,25 @@ translation_of: /ru/technology/platform/psychology-in-quotes/getting-started/
 **请勿在语录或支持请求中公开他人的个人信息、健康资料或账户机密。**[使用条款](https://detai-x.com/zh/technology/platform/psychology-in-quotes/terms) · [隐私声明](https://detai-x.com/zh/technology/platform/psychology-in-quotes/privacy)。
 
 [← 产品概览](index.md) · [收藏与套餐 →](collection-and-plans.md)
+
+## “良好开端”成就 {#good-start}
+
+完成以下三个步骤即可获得成就。您可以在[奖励与礼物](https://detai-x.com/zh/account/gifts)中查看进度。
+
+### 创建或登录 DETai Account {#create-good-start-account}
+
+[注册 DETai Account](https://detai-x.com/zh/signup)。如果已有账号，请[登录](https://detai-x.com/zh/login)。
+
+### 将 DETai Account 与 PiQ 绑定 {#link-good-start-account}
+
+在 Telegram 中打开 [PiQ](https://t.me/DET_psy_in_quotes_bot)，从设置开始绑定流程。[将 Telegram 绑定到您的 DETai Account](../detai-account/index.md#connect-telegram)，然后返回 PiQ。如果页面显示**检查连接**，请点击该按钮。
+
+### 订阅四个频道 {#subscribe-to-channels}
+
+使用同一个 Telegram 账号订阅 DETai 官方频道：[Русский](https://t.me/detai_ru)、[English](https://t.me/detai_en)、[Deutsch](https://t.me/detai_de)和[Suomi](https://t.me/detai_fi)。已有的订阅也会计入。Archivarius 会自动验证，验证后进度会更新。
+
+### 领取奖励 {#claim-reward}
+
+1. 打开[我的奖励](https://detai-x.com/zh/account/gifts?tab=rewards)。
+2. 在**自选书籍**卡片中点击**在 ΨTunes 接受奖励**，然后确认。
+3. 从 ΨTunes 世界藏书中选择一本可领取的有声书。确认后，有声书将添加到您的书库。
