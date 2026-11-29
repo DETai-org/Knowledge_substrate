@@ -12,6 +12,7 @@ Klären Sie den Bedarf: Zitate, Veröffentlichungen, Abonnementbücher, Buchkauf
 
 ## Anleitungen
 
+- [PiQ-Erfolge und Belohnungen](https://docs.detai-x.com/de/technology/platform/psychology-in-quotes/achievements/): Praktische Anleitungen zu Erfolgen, Programmstatus, Kriterien und Belohnungen; persönlichen Fortschritt in der Anwendung prüfen.
 - [DETai Account](https://docs.detai-x.com/de/technology/platform/detai-account/): Profil, Sicherheit, Produkte, Zahlungen, Geschenke und verbundene Apps
 - [Zentrale Account-Navigation (russische Originalfassung; in der Sprache der Person antworten)](https://docs.detai-x.com/ru/technology/platform/detai-account/llms.txt)
 - [Produktübersicht](https://docs.detai-x.com/de/technology/platform/psychology-in-quotes/): Zweck und Einstieg

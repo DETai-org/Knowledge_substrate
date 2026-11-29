@@ -12,6 +12,8 @@ DETai Account 是 DETai 生态系统的统一账号。网站账户中心和 Tele
 
 [打开 DETai 账户中心](https://detai-x.com/zh/account) · [打开 DETai Hub](https://t.me/detai_hub_bot)
 
+[PiQ 成就与奖励](../psychology-in-quotes/achievements/index.md)提供产品计划的操作指南。统一账号模型与产品条件各有职责；实际进度和奖励以产品及账号为准。
+
 ## 创建账号或登录 {#sign-in}
 
 如果已有 DETai Account，请在账户中心登录，而不是重新注册。没有账号时，可在网站创建，或按 DETai Hub 的提示操作。浏览公开引文目录不需要账号。

@@ -76,3 +76,7 @@ Psychology in Quotes 可通过 Telegram 和 Platform DETai 网站使用。语录
 ΨTunes 是 Psychology in Quotes 随 2.0 版发布的有声书与播客模块，连接阅读、聆听、书签及可追溯来源的引文。具体功能以权限、套餐及实际界面为准。 [ΨTunes — 图书与播客](psi-tunes/index.md).
 
 [AI 助手文本导航 (llms.txt)](llms.txt)
+
+## PiQ 成就与奖励
+
+[如何获得成就和领取奖励](achievements/index.md)：操作步骤及进度查看。计划可用性由产品决定。

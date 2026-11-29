@@ -12,6 +12,8 @@ The complete [Account guide (Russian canonical version)](/ru/technology/platform
 
 [Open your DETai account](https://detai-x.com/en/account) · [Open DETai Hub](https://t.me/detai_hub_bot)
 
+[PiQ achievements and rewards](../psychology-in-quotes/achievements/index.md) provides practical guides for product programs. The shared Account model and product-specific criteria have distinct responsibilities; actual progress and rewards are determined by the product and Account.
+
 ## Create an account or sign in {#sign-in}
 
 Open the account area. Sign in if you already have a DETai Account. Otherwise, create an account on the site or follow the invitation in DETai Hub. You can browse the public quote catalog without an account.

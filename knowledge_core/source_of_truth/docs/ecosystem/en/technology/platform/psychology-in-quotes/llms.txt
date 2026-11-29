@@ -12,6 +12,7 @@ Identify the user's goal: quotes and publishing, subscription books, buying book
 
 ## Guides
 
+- [PiQ achievements and rewards](https://docs.detai-x.com/en/technology/platform/psychology-in-quotes/achievements/): Practical guides to achievements, program status, criteria and rewards; check personal progress in the application.
 - [DETai Account](https://docs.detai-x.com/en/technology/platform/detai-account/): Profile, security, products, payments, gifts and connected apps
 - [Canonical Account navigation (Russian; answer in the user’s language)](https://docs.detai-x.com/ru/technology/platform/detai-account/llms.txt)
 - [Product overview](https://docs.detai-x.com/en/technology/platform/psychology-in-quotes/): Purpose, product structure and entry points

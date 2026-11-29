@@ -12,6 +12,7 @@ DETai Account — общая идентичность и связь с прод�
 - [Продукты и подписки](https://docs.detai-x.com/ru/technology/platform/detai-account/subscriptions/): продуктовые планы и независимые основания доступа
 - [Оплата и кошельки](https://docs.detai-x.com/ru/technology/platform/detai-account/payments/): PsyTok, платёжные факты, привязка адреса и соединение устройства
 - [Подарки и достижения](https://docs.detai-x.com/ru/technology/platform/detai-account/gifts-and-achievements/): достижение, награда и подарок, их применение и доставка
+- [Достижения и награды PiQ](https://docs.detai-x.com/ru/technology/platform/psychology-in-quotes/achievements/): руководства по конкретным программам; проверяйте доступность и личный прогресс в приложении
 - [Подключённые плагины и приложения](https://docs.detai-x.com/ru/technology/platform/detai-account/connected-apps/): согласованные права и отзыв подключения
 - [Platform DETai](https://docs.detai-x.com/ru/technology/platform/): портфель и общие границы платформы
 - [Каталог продуктов](https://docs.detai-x.com/ru/brand-and-communications/product-market/product-catalog/): самостоятельные продукты и предложения

@@ -76,3 +76,7 @@ Psychology in Quotes toimii Telegramissa ja Platform DETain verkkosivustolla. Si
 ΨTunes on Psychology in Quotesin versiossa 2.0 julkaistu äänikirja- ja podcastmoduuli. Se yhdistää lukemisen, kuuntelun, kirjanmerkit ja lähteeseen sidotut sitaatit. Saatavuus riippuu oikeuksista, tilauksesta ja sovelluksesta. [ΨTunes — kirjat ja podcastit](psi-tunes/index.md).
 
 [Tekstimuotoinen opas AI-avustajille (llms.txt)](llms.txt)
+
+## PiQ:n saavutukset ja palkinnot
+
+[Saavutusten ja palkintojen opas](achievements/index.md) — käytännön toimet ja edistymisen tarkistus. Saatavuuden määrittää tuote.

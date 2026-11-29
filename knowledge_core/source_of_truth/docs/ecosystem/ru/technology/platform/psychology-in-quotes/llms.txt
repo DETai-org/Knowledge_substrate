@@ -12,6 +12,7 @@
 
 ## Руководства
 
+- [Достижения и награды PiQ](https://docs.detai-x.com/ru/technology/platform/psychology-in-quotes/achievements/): Практические руководства по достижениям, статусу программы, условиям и наградам; личный прогресс проверяется в приложении.
 - [DETai Account](https://docs.detai-x.com/ru/technology/platform/detai-account/): Профиль, безопасность, продукты, оплата, подарки и подключённые приложения
 - [Единая навигация DETai Account для AI-ассистентов](https://docs.detai-x.com/ru/technology/platform/detai-account/llms.txt)
 - [Обзор продукта](https://docs.detai-x.com/ru/technology/platform/psychology-in-quotes/): Назначение, структура продукта и вход

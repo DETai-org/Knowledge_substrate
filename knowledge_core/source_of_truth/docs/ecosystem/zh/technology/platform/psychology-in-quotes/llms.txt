@@ -12,6 +12,7 @@
 
 ## 核心指南
 
+- [PiQ 成就与奖励](https://docs.detai-x.com/zh/technology/platform/psychology-in-quotes/achievements/): 成就、计划状态、条件及奖励操作指南；个人进度在应用内查看。
 - [DETai Account](https://docs.detai-x.com/zh/technology/platform/detai-account/): 个人资料、安全、产品、支付、礼物与已连接应用
 - [Account 统一导航（俄语原版；请使用用户的语言回答）](https://docs.detai-x.com/ru/technology/platform/detai-account/llms.txt)
 - [产品概览](https://docs.detai-x.com/zh/technology/platform/psychology-in-quotes/): 产品定位与使用入口
