@@ -12,9 +12,9 @@ classification:
   audiences: [public, product, support, agents]
 descriptive:
   id: piq-achievements-gift-of-gifts
-  version: v2
+  version: v3
   status: draft
-  date_ymd: 2026-11-28
+  date_ymd: 2026-11-29
 governance:
   canonicality: working
   visibility: public
@@ -33,7 +33,7 @@ achievement_content:
   product: psychology-in-quotes
   code: gift-of-gifts
   ruleVersion: 1
-  publicationVersion: 2
+  publicationVersion: 3
   reward:
     kind: piq.catalog-book
     version: "1"
@@ -46,11 +46,13 @@ achievement_content:
 
 ## Философский слоган {#tagline}
 
-Ценность растёт, когда ею делятся.
+Ведь ценность растёт, когда ею делятся.
 
 ## О достижении {#description}
 
-«Подарок подарков» признаёт подтверждённое дарение книг между пользователями PiQ.
+Иногда одна подаренная книга становится началом истории, о которой даритель может никогда не узнать.
+
+Но именно так знания продолжают свой путь — от человека к человеку.
 
 ## Статус программы {#program-status}
 

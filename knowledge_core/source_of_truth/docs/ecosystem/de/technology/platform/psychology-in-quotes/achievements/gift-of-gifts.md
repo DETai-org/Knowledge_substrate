@@ -11,11 +11,13 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/gift-o
 
 ## Leitsatz {#tagline}
 
-Wert wächst, wenn man ihn teilt.
+Denn Wert wächst, wenn man ihn teilt.
 
 ## Über den Erfolg {#description}
 
-Geschenk der Geschenke würdigt tatsächlich abgeschlossene Buchgeschenke zwischen PiQ-Nutzern.
+Manchmal beginnt mit einem einzigen geschenkten Buch eine Geschichte, von der der Schenkende vielleicht nie erfährt.
+
+Doch genau so wandert Wissen weiter — von Mensch zu Mensch.
 
 ## Programmstatus {#program-status}
 

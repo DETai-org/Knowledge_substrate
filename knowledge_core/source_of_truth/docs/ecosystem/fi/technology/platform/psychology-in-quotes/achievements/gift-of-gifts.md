@@ -11,11 +11,13 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/gift-o
 
 ## Motto {#tagline}
 
-Arvo kasvaa, kun sitä jaetaan.
+Sillä arvo kasvaa, kun sitä jaetaan.
 
 ## Tietoa saavutuksesta {#description}
 
-Lahjojen lahja tunnistaa PiQ-käyttäjien välillä loppuun saatetut kirjalahjat.
+Joskus yksikin lahjaksi annettu kirja aloittaa tarinan, josta lahjan antaja ei ehkä koskaan kuule.
+
+Mutta juuri näin tieto jatkaa matkaansa ihmiseltä toiselle.
 
 ## Ohjelman tila {#program-status}
 

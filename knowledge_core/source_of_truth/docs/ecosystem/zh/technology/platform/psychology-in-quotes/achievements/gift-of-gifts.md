@@ -11,11 +11,13 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/gift-o
 
 ## 理念标语 {#tagline}
 
-价值因分享而增长。
+因为分享让价值不断增长。
 
 ## 关于成就 {#description}
 
-“礼物中的礼物”记录 PiQ 用户之间已完成的图书赠送。
+有时，一本赠出的书会开启一段故事，而赠书的人或许永远不会知晓。
+
+但知识正是这样继续前行，在人与人之间传递。
 
 ## 计划状态 {#program-status}
 

@@ -11,11 +11,13 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/gift-o
 
 ## Tagline {#tagline}
 
-Value grows when it is shared.
+Because value grows when it is shared.
 
 ## About the achievement {#description}
 
-Gift of Gifts recognizes completed book gifts between PiQ users.
+Sometimes a single book given as a gift begins a story the giver may never hear about.
+
+And that is how knowledge continues its journey — from person to person.
 
 ## Program status {#program-status}
 
