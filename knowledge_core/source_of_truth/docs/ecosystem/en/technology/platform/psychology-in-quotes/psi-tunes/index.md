@@ -23,15 +23,25 @@ A book or podcast may have a text edition and an audio version. The player aims 
 
 Personal features use your DETai Account connected to Telegram. Importing text does not automatically place an order or make a book public. Current plans and access conditions are shown on the [official PiQ website](https://detai-x.com/en/technology/platform/psychology-in-quotes). ΨTunes is for working with knowledge, not therapy, diagnosis or medical care.
 
-Paid services use [PsyTok](../../../../company-and-economy/psytok.md). Included plan allowances and purchased shared credits are tracked separately. The user purchases an agreed result and access to the selected variant. Pricing follows the offer terms; using an existing compatible version does not itself change the agreed price. Permanent access covers the purchased language variant; technical corrections do not require a new purchase.
+Paid services use [PsyTok](../../../../company-and-economy/psytok.md). Included plan allowances and purchased shared credits are tracked separately. For individual audio preparation, you purchase the agreed result and access under the terms of the specific order. Pricing follows the offer terms; using an existing compatible version does not itself change the agreed price.
 
 - Included PsyTok expire at the end of their issuing period; purchased PsyTok remain. Eligible included credits are used first, then purchased credits.
 - Subscription books are available during the subscription; previous selections remain on renewal. Adding or replacing a book consumes a selection allowance. Separately acquired and prepared personal materials remain in the library subject to edition rights.
 - Registered Free users can acquire and prepare materials with PsyTok when entitled and available. Check current policy for quotas, book slots, selections and podcast size.
 
+## Acquiring books {#work-acquisition}
+
+When you permanently acquire a book from the world collection or Shade Tunes, you gain listening access to the work in your library, not just to one selected language. This includes all eligible published standard language editions, including those released in the future. You do not need to buy the book again to switch languages. The same principle applies to catalog books received as gifts or rewards.
+
+We follow the principle of **Growing Ownership Value**: the value of an acquired digital work can increase over time. New language editions expand the possibilities of your library without a second purchase. Multilingual access helps readers discover ideas across cultures without creating additional language barriers.
+
+A book selected with a subscription occupies one book slot regardless of the number of language editions. Switching languages does not consume another selection or extend the subscription access period. Individual audio preparation and purchases of private recordings may have separate terms for a specific recording or edition.
+
+Edition availability depends on editorial readiness and distribution rights. We do not promise a release date for every translation. Acquisition grants usage rights within ΨTunes, not copyright ownership. [How to choose language editions](listening.md#language-editions).
+
 ## Gifts {#gifts}
 
-In the developing ΨTunes gifting flow, **Pro** lets you give an eligible book you purchased or uploaded. Eligibility is checked for the selected version and language. You keep your access, and the recipient receives permanent access to that version. Subscription-only access does not make a book eligible for gifting; a personal upload is not published in the shared catalog.
+In the developing ΨTunes gifting flow, **Pro** lets you give an eligible book you purchased or uploaded. Gifting eligibility is checked against the applicable rights. You keep your access, and the recipient of a catalog book receives permanent access to the work under the [general acquisition rules](#work-acquisition). Access to a personal material may be limited to a specific recording or edition. Subscription-only access does not make a book eligible for gifting; a personal upload is not published in the shared catalog.
 
 Open the book and choose “Give a book”. Enter the recipient’s **DETai Account username**, not their Telegram username. If you do not know it, or the person has not completed registration, choose **“Give via a link”**. After a separate confirmation, a one-use link is created. The first other user to activate it receives the gift. Send the link privately to the intended recipient; full registration in advance is not required.
 

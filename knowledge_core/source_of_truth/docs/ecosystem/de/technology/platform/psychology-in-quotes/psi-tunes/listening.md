@@ -11,6 +11,18 @@ translation_of: /ru/technology/platform/psychology-in-quotes/psi-tunes/listening
 
 Öffne in ΨTunes den **Katalog**, wähle ein Buch oder öffne **DETai-Podcasts** und wähle **Hörprobe**, falls verfügbar. Starte die Wiedergabe, wenn der Player dazu auffordert. Wenn eine Anmeldung oder Telegram-Verbindung nötig ist, folge dem Hinweis in PiQ. Der Katalogeintrag allein gibt keinen Zugriff auf das vollständige Audio.
 
+## Sprachausgaben {#language-editions}
+
+Oberflächensprache und Hörsprache sind unabhängig voneinander. In der Weltsammlung und in Shade Tunes folgt der anfängliche Katalogfilter der Oberflächensprache. Ändere ihn oder setze ihn zurück, um Bücher in anderen Sprachen zu entdecken. Ein Werk hat eine Katalogkarte; Flaggen zeigen die verfügbaren fertigen Sprachausgaben. Hörproben in anderen Sprachen verändern deinen eigentlichen Hörfortschritt nicht.
+
+Wähle in der Buchgalerie eine Flagge, um die entsprechende Ausgabe mit Cover und Buchangaben anzusehen. Wenn du das Hören beginnst oder fortsetzt, wird die gewählte Sprache für dieses Buch in deinem DETai Account gespeichert. In deiner Bibliothek bleibt eine Karte pro Werk mit der gewählten Ausgabe und ihrem Fortschritt. Wird dasselbe Buch gerade in einer anderen Sprache abgespielt, bittet die Anwendung um Bestätigung des Wechsels. Hörfortschritt und Lesezeichen werden für jede Ausgabe separat gespeichert.
+
+[Mehr über den Erwerb von Büchern](index.md#work-acquisition).
+
+## Eine neue Sprachausgabe anfragen {#language-requests}
+
+Fehlt deine gewünschte Sprache, öffne die Sprachausgaben und wähle die Anfrage für diese Sprache. Wir berücksichtigen deine Wünsche bei der Entwicklung der Sammlung und benachrichtigen dich im PiQ-Bot, sobald die gewünschte Ausgabe verfügbar ist. Eine Anfrage ist kostenlos, kein Übersetzungsauftrag und keine Garantie für einen Veröffentlichungstermin. Freiwillige Unterstützung der Sammlung ersetzt den Erwerb des Buches nicht.
+
 ## Lesezeichen setzen und wiederfinden {#bookmark}
 
 Öffne bei einem verfügbaren Titel **Anhören** und wähle im vollständigen Player **Lesezeichen setzen**. Öffne **Lesezeichen** beim selben Buch oder bei derselben Folge, um zur gespeicherten Stelle zurückzukehren. Ein Lesezeichen verlängert den Hörzugriff nicht.

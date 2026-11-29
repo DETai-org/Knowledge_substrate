@@ -23,15 +23,25 @@ Ein Buch oder Podcast kann eine Textfassung und eine dazugehörige Audiofassung 
 
 Persönliche Funktionen nutzen ein mit Telegram verbundenes DETai Account. Ein Textimport ist weder automatisch ein kostenpflichtiger Auftrag noch eine Veröffentlichung. Aktuelle Tarife stehen auf der [PiQ-Produktseite](https://detai-x.com/de/technology/platform/psychology-in-quotes). ΨTunes ersetzt keine Psychotherapie oder medizinische Versorgung.
 
-Kostenpflichtige Dienste werden in [PsyTok](../../../../company-and-economy/psytok.md) berechnet. Tarifkontingente und gekauftes gemeinsames Guthaben werden getrennt geführt. Der Nutzer erwirbt ein vereinbartes Ergebnis und Zugang zur gewählten Variante. Der Preis folgt den Angebotsbedingungen; die Nutzung einer vorhandenen passenden Fassung verändert für sich genommen nicht den vereinbarten Preis. Dauerhafter Zugang gilt für die erworbene Sprachvariante; technische Korrekturen erfordern keinen erneuten Kauf.
+Kostenpflichtige Dienste werden in [PsyTok](../../../../company-and-economy/psytok.md) berechnet. Tarifkontingente und gekauftes gemeinsames Guthaben werden getrennt geführt. Bei einer individuellen Audiovorbereitung erwirbst du das vereinbarte Ergebnis und den Zugang zu den Bedingungen des jeweiligen Auftrags. Der Preis folgt den Angebotsbedingungen; die Nutzung einer vorhandenen passenden Fassung verändert für sich genommen nicht den vereinbarten Preis.
 
 - Enthaltene PsyTok verfallen am Ende ihres Ausgabezeitraums; gekaufte bleiben erhalten. Passende enthaltene PsyTok werden zuerst genutzt, dann gekaufte.
 - Abonnementbücher sind während des Abonnements verfügbar; frühere Auswahlen bleiben bei Verlängerung bestehen. Hinzufügen oder Ersetzen verbraucht eine Auswahl. Separat erworbene und vorbereitete eigene Materialien bleiben gemäß Fassungsrechten in der Bibliothek.
 - Registrierte Free-Nutzende können Materialien mit PsyTok erwerben oder vorbereiten, soweit Rechte und Aktion verfügbar sind. Kontingente, Buchplätze, Auswahlen und Podcastgrößen in der aktuellen Policy prüfen.
 
+## Bücher erwerben {#work-acquisition}
+
+Wenn du ein Buch aus der Weltsammlung oder Shade Tunes dauerhaft erwirbst, erhältst du in deiner Bibliothek Hörzugang zum Werk und nicht nur zu einer ausgewählten Sprache. Dazu gehören alle zulässigen veröffentlichten regulären Sprachausgaben, auch solche, die künftig erscheinen. Ein Sprachwechsel erfordert keinen erneuten Kauf. Dasselbe gilt für Katalogbücher, die du als Geschenk oder Belohnung erhältst.
+
+Wir folgen dem Prinzip **Growing Ownership Value**: Der Wert eines erworbenen digitalen Werks kann mit der Zeit wachsen. Neue Sprachausgaben erweitern die Möglichkeiten deiner Bibliothek ohne erneuten Kauf. Mehrsprachigkeit erleichtert den Zugang zu Ideen verschiedener Kulturen, ohne zusätzliche Sprachbarrieren zu schaffen.
+
+Ein im Abonnement ausgewähltes Werk belegt unabhängig von der Zahl seiner Sprachausgaben einen Buchplatz. Ein Sprachwechsel verbraucht keine weitere Auswahl und verlängert den Abonnementzugang nicht. Für individuelle Audiovorbereitung und private Aufnahmen können eigene Bedingungen für eine bestimmte Aufnahme oder Ausgabe gelten.
+
+Die Verfügbarkeit hängt von der redaktionellen Freigabe und den Verbreitungsrechten ab. Wir versprechen keinen Veröffentlichungstermin für jede Übersetzung. Der Erwerb gewährt Nutzungsrechte in ΨTunes, nicht das Urheberrecht am Werk. [Sprachausgaben auswählen](listening.md#language-editions).
+
 ## Geschenke {#gifts}
 
-Im sich entwickelnden ΨTunes-Geschenkablauf kannst du mit **Pro** ein geeignetes gekauftes oder selbst hochgeladenes Buch verschenken. Die Berechtigung wird für die gewählte Version und Sprache geprüft. Dein Zugang bleibt erhalten; der Empfänger erhält dauerhaften Zugang zu dieser Version. Reiner Abonnementzugang berechtigt nicht zum Verschenken. Ein persönlicher Upload wird dadurch nicht im gemeinsamen Katalog veröffentlicht.
+Im sich entwickelnden ΨTunes-Geschenkablauf kannst du mit **Pro** ein geeignetes gekauftes oder selbst hochgeladenes Buch verschenken. Ob ein Geschenk möglich ist, wird anhand der geltenden Rechte geprüft. Dein Zugang bleibt erhalten; der Empfänger eines Katalogbuchs erhält dauerhaften Zugang zum Werk nach den [allgemeinen Erwerbsregeln](#work-acquisition). Bei persönlichen Materialien kann der Zugang auf eine bestimmte Aufnahme oder Ausgabe beschränkt sein. Reiner Abonnementzugang berechtigt nicht zum Verschenken. Ein persönlicher Upload wird dadurch nicht im gemeinsamen Katalog veröffentlicht.
 
 Öffne das Buch und wähle „Buch verschenken“. Gib den **DETai-Account-Benutzernamen** des Empfängers ein, nicht seinen Telegram-Benutzernamen. Ist er unbekannt oder hat die Person noch keine vollständige Registrierung, wähle **„Per Link verschenken“**. Nach einer gesonderten Bestätigung entsteht ein einmaliger Link. Der erste andere Nutzer, der ihn aktiviert, erhält das Geschenk. Sende ihn privat an den vorgesehenen Empfänger; eine vollständige Registrierung im Voraus ist nicht nötig.
 
