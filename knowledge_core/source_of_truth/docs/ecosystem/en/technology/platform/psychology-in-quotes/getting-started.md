@@ -73,3 +73,25 @@ A send operation may be `pending`, `failed` or `uncertain`. If the result is unc
 **Do not include other people's personal information, health details or account secrets in quotes or support requests.** [Terms of use](https://detai-x.com/en/technology/platform/psychology-in-quotes/terms) · [Privacy](https://detai-x.com/en/technology/platform/psychology-in-quotes/privacy).
 
 [← Overview](index.md) · [Collection and plans →](collection-and-plans.md)
+
+## Good Start achievement {#good-start}
+
+Complete these three steps to earn Good Start. You can follow your progress in [Rewards and gifts](https://detai-x.com/en/account/gifts).
+
+### Create a DETai Account or sign in {#create-good-start-account}
+
+Open [DETai Account registration](https://detai-x.com/en/signup) and complete it. If you already have an account, [sign in](https://detai-x.com/en/login).
+
+### Link your DETai Account to PiQ {#link-good-start-account}
+
+Open [PiQ in Telegram](https://t.me/DET_psy_in_quotes_bot) and start linking from Settings. [Connect Telegram to your DETai Account](../detai-account/index.md#connect-telegram) and return to PiQ. If **Check connection** is available, select it.
+
+### Subscribe to the four channels {#subscribe-to-channels}
+
+Use the same Telegram account to subscribe to the official DETai channels: [Русский](https://t.me/detai_ru), [English](https://t.me/detai_en), [Deutsch](https://t.me/detai_de), and [Suomi](https://t.me/detai_fi). Existing subscriptions count. Archivarius checks them automatically, and your progress updates once they are confirmed.
+
+### Claim your reward {#claim-reward}
+
+1. Open [My rewards](https://detai-x.com/en/account/gifts?tab=rewards).
+2. In **Book of your choice**, select **Accept in ΨTunes** and confirm.
+3. Choose an eligible audiobook from the ΨTunes world collection. It appears in your library after confirmation.

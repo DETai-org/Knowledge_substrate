@@ -73,3 +73,25 @@ Eine Sendung kann den Status `pending`, `failed` oder `uncertain` erhalten. Ist 
 **Veröffentlichen Sie weder personenbezogene Daten anderer noch Gesundheitsangaben oder Kontogeheimnisse in Zitaten oder Support-Anfragen.** [Nutzungsbedingungen](https://detai-x.com/de/technology/platform/psychology-in-quotes/terms) · [Datenschutz](https://detai-x.com/de/technology/platform/psychology-in-quotes/privacy).
 
 [← Übersicht](index.md) · [Sammlung und Tarife →](collection-and-plans.md)
+
+## Erfolg „Guter Start“ {#good-start}
+
+Erfüllen Sie diese drei Bedingungen für den Erfolg. Ihren Fortschritt finden Sie unter [Belohnungen und Geschenke](https://detai-x.com/de/account/gifts).
+
+### DETai Account erstellen oder anmelden {#create-good-start-account}
+
+[Registrieren Sie einen DETai Account](https://detai-x.com/de/signup) oder [melden Sie sich an](https://detai-x.com/de/login), wenn Sie bereits ein Konto haben.
+
+### DETai Account mit PiQ verknüpfen {#link-good-start-account}
+
+Öffnen Sie [PiQ in Telegram](https://t.me/DET_psy_in_quotes_bot) und starten Sie die Verknüpfung in den Einstellungen. [Verbinden Sie Telegram mit Ihrem DETai Account](../detai-account/index.md#connect-telegram) und kehren Sie zu PiQ zurück. Wenn **Verbindung prüfen** angezeigt wird, wählen Sie diese Option.
+
+### Vier Kanäle abonnieren {#subscribe-to-channels}
+
+Abonnieren Sie mit demselben Telegram-Konto die offiziellen DETai-Kanäle: [Русский](https://t.me/detai_ru), [English](https://t.me/detai_en), [Deutsch](https://t.me/detai_de) und [Suomi](https://t.me/detai_fi). Bestehende Abonnements zählen mit. Archivarius prüft sie automatisch. Nach der Bestätigung wird Ihr Fortschritt aktualisiert.
+
+### Belohnung erhalten {#claim-reward}
+
+1. Öffnen Sie [Meine Belohnungen](https://detai-x.com/de/account/gifts?tab=rewards).
+2. Wählen Sie bei **Buch nach Wahl** die Schaltfläche **In ΨTunes annehmen** und bestätigen Sie die Annahme.
+3. Wählen Sie ein verfügbares Hörbuch aus der Weltsammlung von ΨTunes. Nach der Bestätigung erscheint es in Ihrer Bibliothek.
