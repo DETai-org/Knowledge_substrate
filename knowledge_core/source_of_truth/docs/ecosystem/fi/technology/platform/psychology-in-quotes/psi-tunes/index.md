@@ -23,15 +23,25 @@ Kirjalla tai podcastilla voi olla tekstiversio ja sitä vastaava ääniversio. S
 
 Henkilökohtaiset ominaisuudet käyttävät Telegramiin yhdistettyä DETai Account -tiliä. Tekstin tuominen ei automaattisesti aloita maksullista tilausta tai julkaise sitä. Ajantasaiset ehdot näkyvät [PiQ:n sivulla](https://detai-x.com/fi/technology/platform/psychology-in-quotes). ΨTunes ei ole psykoterapiaa eikä terveydenhuoltoa.
 
-Maksulliset palvelut hinnoitellaan [PsyTok-yksiköissä](../../../../company-and-economy/psytok.md). Tilaukseen sisältyvät erät ja ostettu yhteinen saldo pidetään erillään. Käyttäjä ostaa sovitun lopputuloksen ja valitun version käyttöoikeuden. Hinta määräytyy tarjouksen ehdoista; valmiin yhteensopivan version käyttäminen ei itsessään muuta sovittua hintaa. Pysyvä oikeus koskee ostettua kieliversiota; tekniset korjaukset eivät edellytä uutta ostoa.
+Maksulliset palvelut hinnoitellaan [PsyTok-yksiköissä](../../../../company-and-economy/psytok.md). Tilaukseen sisältyvät erät ja ostettu yhteinen saldo pidetään erillään. Yksilöllisessä äänituotannossa hankit sovitun lopputuloksen ja käyttöoikeuden kyseisen tilauksen ehtojen mukaisesti. Hinta määräytyy tarjouksen ehdoista; valmiin yhteensopivan version käyttäminen ei itsessään muuta sovittua hintaa.
 
 - Tilaukseen sisältyvät PsyTok-yksiköt vanhenevat myöntämisjakson lopussa; ostetut säilyvät. Soveltuvat sisältyvät yksiköt käytetään ensin.
 - Tilauskirjat ovat käytettävissä tilauksen ajan; aiemmat valinnat säilyvät uusittaessa. Lisääminen tai vaihtaminen käyttää valintakiintiötä. Erikseen hankitut ja valmistellut omat aineistot säilyvät kirjastossa version oikeuksien mukaan.
 - Rekisteröitynyt Free-käyttäjä voi hankkia tai valmistella aineistoja PsyTok-yksiköillä, jos oikeudet ja toiminto ovat saatavilla. Tarkista kiintiöt, kirjapaikat, valinnat ja podcastin enimmäiskoko käytännöistä.
 
+## Kirjojen hankkiminen {#work-acquisition}
+
+Kun hankit kirjan pysyvästi maailmankokoelmasta tai Shade Tunesista, saat kirjastossasi kuunteluoikeuden teokseen, et vain valitsemaasi kieleen. Oikeus kattaa kaikki sallitut julkaistut tavalliset kieliversiot, myös myöhemmin ilmestyvät. Kieltä vaihtaessasi sinun ei tarvitse ostaa kirjaa uudelleen. Sama periaate koskee luettelon kirjoja, jotka saat lahjaksi tai palkinnoksi.
+
+Noudatamme **Growing Ownership Value** -periaatetta: hankitun digitaalisen teoksen arvo voi kasvaa ajan myötä. Uudet kieliversiot laajentavat kirjastosi mahdollisuuksia ilman uutta ostoa. Monikielisyys auttaa tutustumaan eri kulttuurien ajatuksiin luomatta uusia kielimuureja.
+
+Tilauksella valittu teos vie yhden kirjapaikan kieliversioiden määrästä riippumatta. Kielen vaihtaminen ei kuluta uutta valintaa eikä pidennä tilaukseen perustuvan käyttöoikeuden voimassaoloa. Yksilölliseen äänituotantoon ja yksityisten tallenteiden hankintaan voi liittyä tiettyä tallennetta tai versiota koskevia erillisiä ehtoja.
+
+Kieliversioiden saatavuus riippuu toimituksellisesta valmiudesta ja levitysoikeuksista. Emme lupaa jokaiselle käännökselle julkaisupäivää. Hankinta antaa käyttöoikeuden ΨTunesissa, ei teoksen tekijänoikeutta. [Kieliversioiden valitseminen](listening.md#language-editions).
+
 ## Lahjat {#gifts}
 
-Kehitteillä olevassa ΨTunes-lahjatoiminnossa **Pro** mahdollistaa sopivan ostamasi tai itse lataamasi kirjan lahjoittamisen. Kelpoisuus tarkistetaan valitun version ja kielen osalta. Oma käyttöoikeutesi säilyy, ja vastaanottaja saa pysyvän oikeuden tähän versioon. Pelkkä tilaukseen kuuluva kuunteluoikeus ei oikeuta lahjoittamaan kirjaa. Oma lataus ei myöskään tule yhteiseen luetteloon.
+Kehitteillä olevassa ΨTunes-lahjatoiminnossa **Pro** mahdollistaa sopivan ostamasi tai itse lataamasi kirjan lahjoittamisen. Lahjoittamisen edellytykset tarkistetaan voimassa olevien oikeuksien perusteella. Oma käyttöoikeutesi säilyy, ja luettelossa olevan kirjan vastaanottaja saa pysyvän käyttöoikeuden teokseen [yleisten hankintasääntöjen](#work-acquisition) mukaisesti. Henkilökohtaisen aineiston oikeus voi koskea vain tiettyä tallennetta tai versiota. Pelkkä tilaukseen kuuluva kuunteluoikeus ei oikeuta lahjoittamaan kirjaa. Oma lataus ei myöskään tule yhteiseen luetteloon.
 
 Avaa kirja ja valitse ”Anna kirja lahjaksi”. Syötä vastaanottajan **DETai Account -käyttäjänimi**, ei Telegram-käyttäjänimeä. Jos et tiedä nimeä tai henkilö ei ole viimeistellyt rekisteröitymistä, valitse **”Anna lahjaksi linkillä”**. Erillisen vahvistuksen jälkeen syntyy kertakäyttöinen linkki. Ensimmäinen muu käyttäjä, joka aktivoi sen, saa lahjan. Lähetä linkki suoraan vastaanottajalle; täydellistä rekisteröitymistä etukäteen ei tarvita.
 
