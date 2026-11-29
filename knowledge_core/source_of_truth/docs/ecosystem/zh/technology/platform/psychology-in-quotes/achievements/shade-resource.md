@@ -11,11 +11,13 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 ## 理念标语 {#tagline}
 
-阴影中蕴藏着潜能。
+*因为阴影中蕴藏着潜力* 🌓
 
 ## 关于成就 {#description}
 
-阴影不一定是障碍，其中也可能蕴藏尚未发现的潜能。ΨTunes 的这一多等级计划记录图书活动及创作成果，而非评估个人心理特征。 已获得的等级决定对 ShadeTunes 收藏相应部分的访问权限。
+并非所有值得探寻的事物都在光亮处。
+
+有些发现会让熟悉的世界呈现出全然不同的面貌。每升一级，你都会发现一些曾经隐藏的事物。
 
 ## 计划状态 {#program-status}
 
@@ -59,4 +61,8 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 ## 获得成就时的祝贺 {#congratulations}
 
-您又向自我认识迈进了一步。愿曾经隐藏在阴影中的事物成为新可能性的源泉。
+恭喜你达到新等级！
+
+又一扇门打开了。曾经隐于阴影中的事物，如今已触手可及。
+
+继续前行吧。也许最重要的发现还在前方。

@@ -11,11 +11,13 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 ## Leitsatz {#tagline}
 
-Im Schatten liegt verborgenes Potenzial.
+*Denn im Schatten verbirgt sich Potenzial* 🌓
 
 ## Über den Erfolg {#description}
 
-Im Schatten kann unentdecktes Potenzial liegen. Das mehrstufige Programm in ΨTunes würdigt den Umgang mit Büchern und kreative Arbeit, nicht persönliche psychologische Eigenschaften. Die erreichte Stufe bestimmt den Zugang zum entsprechenden Teil der ShadeTunes-Sammlung.
+Nicht alles, was es zu entdecken lohnt, liegt im Licht.
+
+Manche Entdeckungen lassen die vertraute Welt ganz anders erscheinen. Mit jeder neuen Stufe entdeckst du, was zuvor verborgen blieb.
 
 ## Programmstatus {#program-status}
 
@@ -59,4 +61,8 @@ Die Stufen öffnen entsprechende Bereiche des ShadeTunes-Katalogs zum Ansehen un
 
 ## Glückwunsch beim Erreichen des Erfolgs {#congratulations}
 
-Du hast einen weiteren Schritt zur Selbsterkenntnis gemacht. Möge das, was einst im Schatten lag, zu einer Quelle neuer Möglichkeiten werden.
+Glückwunsch zur neuen Stufe!
+
+Eine weitere Tür steht offen. Was bisher im Schatten lag, ist jetzt für dich zugänglich.
+
+Geh weiter. Vielleicht liegen deine bedeutendsten Entdeckungen noch vor dir.

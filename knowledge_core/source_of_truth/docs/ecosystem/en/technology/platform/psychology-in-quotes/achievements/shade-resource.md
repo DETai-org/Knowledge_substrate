@@ -11,11 +11,13 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 ## Tagline {#tagline}
 
-There is potential hidden in the shadow.
+*There is potential hidden in the shadows* 🌓
 
 ## About the achievement {#description}
 
-The shadow can contain undiscovered potential rather than simply being an obstacle. This leveled ΨTunes program recognizes book-related activity and creative work, not psychological traits. The earned level determines access to the corresponding part of the ShadeTunes collection.
+Not everything worth discovering lies in the light.
+
+Some discoveries change how you see the world you thought you knew. With each new level, you’ll uncover what once remained hidden.
 
 ## Program status {#program-status}
 
@@ -59,4 +61,8 @@ Levels unlock access to corresponding parts of the ShadeTunes catalog, allowing 
 
 ## Congratulations upon earning the achievement {#congratulations}
 
-You have taken another step toward self-discovery. May what once remained in the shadow become a source of new possibilities.
+Congratulations on reaching a new level!
+
+Another door has opened. What once remained in the shadows is now within reach.
+
+Keep going. Your most meaningful discoveries may still lie ahead.

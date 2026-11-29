@@ -11,11 +11,13 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 ## Motto {#tagline}
 
-Varjossa piilee potentiaalia.
+*Sillä varjoissa piilee mahdollisuuksia* 🌓
 
 ## Tietoa saavutuksesta {#description}
 
-Varjossa voi olla vielä löytämätöntä potentiaalia. ΨTunesin monitasoinen ohjelma tunnistaa kirjojen parissa tehdyt toimet ja luovan työn, ei psykologisia ominaisuuksia. Saavutettu taso määrittää pääsyn ShadeTunes-kokoelman vastaavaan osaan.
+Kaikki tutustumisen arvoinen ei ole valossa.
+
+Jotkin löydöt saavat tutun maailman näyttämään aivan toisenlaiselta. Jokainen uusi taso paljastaa jotakin, mikä oli aiemmin piilossa.
 
 ## Ohjelman tila {#program-status}
 
@@ -59,4 +61,8 @@ Tasot avaavat vastaavat osat ShadeTunesin luettelosta sallittujen kirjojen tarka
 
 ## Onnittelut saavutuksesta {#congratulations}
 
-Olet ottanut uuden askeleen kohti itsetuntemusta. Olkoon se, mikä aiemmin jäi varjoon, uusien mahdollisuuksien lähde.
+Onnea uudesta tasosta!
+
+Jälleen yksi ovi on avautunut. Se, mikä ennen jäi varjoon, on nyt ulottuvillasi.
+
+Jatka matkaasi. Ehkä merkittävimmät löytösi ovat vielä edessäpäin.

@@ -14,7 +14,7 @@ Knowledge Substrate is the single editable editorial source for the public, loca
 
 ## Explicit extraction map
 
-Parse Markdown structure, not visual HTML or guessed paragraphs. Headings use explicit `{#id}` anchors. Exported prose blocks contain one plain-text paragraph directly under the corresponding heading, with whitespace normalized. The heading label is not part of the exported prose. Reject absent/duplicate required anchors, ambiguous blocks, unsupported markup and unknown criterion IDs.
+Parse Markdown structure, not visual HTML or guessed paragraphs. Headings use explicit `{#id}` anchors. Exported prose blocks contain one plain-text paragraph directly under the corresponding heading, with whitespace normalized. The `#description` and `#congratulations` blocks may contain several plain-text paragraphs. The extractor preserves their boundaries as blank lines. A `#tagline` paragraph may use one Markdown emphasis span with plain surrounding text, such as an emoji. The extractor exports the text without markup. The heading label is not part of the exported prose. Reject absent/duplicate required anchors, ambiguous blocks, unsupported markup and unknown criterion IDs.
 
 | Runtime field | Markdown source |
 | --- | --- |
