@@ -57,6 +57,8 @@ Valmisteltujen sääntöjen mukaan taso voi nousta enintään kerran 30 päiväs
 
 Tasot avaavat vastaavat osat ShadeTunesin luettelosta sallittujen kirjojen tarkastelua ja hankkimista varten. Kaikkia kirjoja ei anneta ilmaiseksi. PiQ vahvistaa todellisen käyttöoikeuden. Tilauksen vaihtaminen ei yksin poista saavutettua tasoa tai pysyvästi hankittuja oikeuksia. Uudet hankinnat riippuvat voimassa olevista ehdoista ja saatavuudesta.
 
+Tulevat löydöt ShadeTunesissa voivat olla henkilökohtaisempia: [toivelistalle](../psi-tunes/index.md#wishlist) tallentamasi kirjat voivat tehdä seuraavan tason yllätyksestä entistä mieluisamman. Jo avatut kirjat säilyvät ennallaan; toive ei tarkoita maksutonta hankintaa tai kuunteluoikeutta.
+
 [Tarkista edistyminen](index.md#where-to-find).
 
 ## Onnittelut saavutuksesta {#congratulations}
