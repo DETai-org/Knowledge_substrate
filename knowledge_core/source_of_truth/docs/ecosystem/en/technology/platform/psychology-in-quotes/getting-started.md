@@ -15,9 +15,19 @@ translation_of: /ru/technology/platform/psychology-in-quotes/getting-started/
 
 Open the [Telegram bot](https://t.me/DET_psy_in_quotes_bot) and select `/start`, or begin with the [public web catalogue](https://detai-x.com/en/technology/platform/psychology-in-quotes). **You do not need a DETai Account** to explore published quotes, their sources or prepared translations. Watermarks on public images are a normal part of the preview experience.
 
-**Public guest mode:** favourites and a temporary personal watermarked card, with limits on attempts and retention. You may be able to try again once the cycle ends. check the running bot for the current guest restrictions. See the [live Free / Plus / Pro comparison on the website](https://detai-x.com/en/technology/platform/psychology-in-quotes#piq-plans).
+**Public guest mode:** favourites and a temporary personal watermarked card, with limits on attempts and retention. You may be able to try again once the cycle ends. check the running bot for the current guest restrictions.
 
-**When you need a DETai Account:** to retain your own creations beyond the guest expiry date, obtain a clean PNG, use a permanent collection, create Stories and publish through PiQ. An Account is free at the Free tier; Plus/Pro govern extended capabilities.
+### Why do I need a DETai Account? {#why-account}
+
+A DETai Account is free. It helps you keep your materials and continue working with them in Telegram and on the website. With an account, you can use a permanent collection, obtain watermark-free quote images, create Stories and publish materials within your available rights and limits. Basic access in ΨTunes also includes detailed information about available books. This does not automatically grant listening rights or unlock restricted books.
+
+**Public is guest mode.** It applies when the current interface does not recognize your DETai Account, for example if you are signed out on the website or have not linked Telegram. You may already have an account elsewhere. **Free is the basic PiQ plan at no charge.** It applies after sign-in or Telegram linking if the recognized account has no active Plus or Pro subscription.
+
+[Current plans, features and limits on the website →](https://detai-x.com/en/technology/platform/psychology-in-quotes#piq-plans)
+
+**Plus / Pro** extend the capabilities of the same product; they are not a separate ecosystem membership. No paid subscription is required to use Free.
+
+[Create or connect a DETai Account in Telegram](https://t.me/detai_hub_bot?start=src_piq_account_entry_en).
 
 1. In PiQ, choose **“Open DETai Hub”** when prompted to connect an Account. Opening Hub alone neither registers you nor links accounts.
 2. If Telegram is already linked to a DETai Account, Hub will display your existing account. Otherwise, choose either to **create an Account inside Hub** or **connect one you already created on the website**.
@@ -25,10 +35,6 @@ Open the [Telegram bot](https://t.me/DET_psy_in_quotes_bot) and select `/start`,
 4. Return to PiQ. **Your next normal action automatically checks the connection**, after which eligible guest data may be transferred to the permanent collection. “Check connection” can refresh the screen immediately, but is optional. Then open “Settings” → “My subscription”: a free Account grants Free, not Plus or Pro.
 
 On the first handoff, Hub may receive **PiQ's interface language**. If Hub already has a saved language preference, that preference takes precedence. This does not change the language of a quote, its translation or the Account's profile language.
-
-**Public is guest mode.** It applies when the current interface does not recognize your DETai Account, for example if you are signed out on the website or have not linked Telegram. You may already have an account elsewhere. **Free is the basic PiQ plan at no charge.** It applies after sign-in or Telegram linking if the recognized account has no active Plus or Pro subscription.
-
-[Current plans, features and limits on the website →](https://detai-x.com/en/technology/platform/psychology-in-quotes#piq-plans)
 
 ### What carries over after linking Telegram {#guest-transfer}
 
