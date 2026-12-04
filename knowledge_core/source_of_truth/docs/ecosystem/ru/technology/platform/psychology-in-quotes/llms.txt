@@ -32,6 +32,9 @@
 - [Изменить фото DETai Account](https://docs.detai-x.com/ru/technology/platform/detai-account/profile/#profile-photo)
 - [Что сохранится после привязки Telegram](https://docs.detai-x.com/ru/technology/platform/psychology-in-quotes/getting-started/#guest-transfer)
 
+- [Wishlist — список желаний](https://docs.detai-x.com/ru/technology/platform/psychology-in-quotes/psi-tunes/#wishlist): сохранение интересующих книг, связь с будущими открытиями ShadeTunes и достижением «Тень — это ресурс»; не право на прослушивание. Функция готовится.
+- [Амбассадор знаний](https://docs.detai-x.com/ru/technology/platform/psychology-in-quotes/achievements/knowledge-ambassador/#sharing): личная ссылка только в Telegram, знакомство через книгу, подтверждённые приглашения и награды.
+
 ## Актуальные данные
 
 - [Сравнение тарифов](https://detai-x.com/ru/technology/platform/psychology-in-quotes#piq-plans): Сравнение Free / Plus / Pro для человека
