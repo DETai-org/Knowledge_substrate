@@ -29,6 +29,14 @@ Maksulliset palvelut hinnoitellaan [PsyTok-yksiköissä](../../../../company-and
 - Tilauskirjat ovat käytettävissä tilauksen ajan; aiemmat valinnat säilyvät uusittaessa. Lisääminen tai vaihtaminen käyttää valintakiintiötä. Erikseen hankitut ja valmistellut omat aineistot säilyvät kirjastossa version oikeuksien mukaan.
 - Rekisteröitynyt Free-käyttäjä voi hankkia tai valmistella aineistoja PsyTok-yksiköillä, jos oikeudet ja toiminto ovat saatavilla. Tarkista kiintiöt, kirjapaikat, valinnat ja podcastin enimmäiskoko käytännöistä.
 
+## Wishlist – toivelista {#wishlist}
+
+Tallenna kirjat, joihin haluat palata, valitsemalla jaetulla kirjakortilla Haluan tämän kirjan. Voit lisätä ja poistaa toiveita; vieraana tallennetut toiveet säilyvät, kun yhdistät myöhemmin DETai Accountin. Toive ei ole ostos eikä kuunteluoikeus.
+
+Kun saavutat seuraavan [Varjo voimavarana](../achievements/shade-resource.md#claim-reward) -tason, toiveesi voivat tehdä ShadeTunesissa odottavasta yllätyksestä entistä mieluisamman. Jo avatut kirjat säilyvät ennallaan.
+
+Ominaisuutta valmistellaan; tarkista saatavuus sovelluksesta.
+
 ## Kirjojen hankkiminen {#work-acquisition}
 
 Kun hankit kirjan pysyvästi maailmankokoelmasta tai Shade Tunesista, saat kirjastossasi kuunteluoikeuden teokseen, et vain valitsemaasi kieleen. Oikeus kattaa kaikki sallitut julkaistut tavalliset kieliversiot, myös myöhemmin ilmestyvät. Kieltä vaihtaessasi sinun ei tarvitse ostaa kirjaa uudelleen. Sama periaate koskee luettelon kirjoja, jotka saat lahjaksi tai palkinnoksi.
