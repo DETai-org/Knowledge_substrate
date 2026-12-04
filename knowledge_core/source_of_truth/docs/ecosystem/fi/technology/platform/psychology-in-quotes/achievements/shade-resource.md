@@ -15,9 +15,15 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 ## Tietoa saavutuksesta {#description}
 
-Kaikki tutustumisen arvoinen ei ole valossa.
+Kaikki löytämisen arvoinen ei ole valossa.
 
-Jotkin löydöt saavat tutun maailman näyttämään aivan toisenlaiselta. Jokainen uusi taso paljastaa jotakin, mikä oli aiemmin piilossa.
+Jätämme tarkoituksella joitakin tämän saavutuksen ja sen palkintojen piirteitä paljastamatta. Uuden löytäminen omin päin on itsessään arvokasta.
+
+Jos tunnet Carl Gustav Jungin analyyttista psykologiaa, tiedät luultavasti, että varjossa piilee paitsi se, mitä vältämme, myös potentiaalia, jota emme ole vielä löytäneet.
+
+Juuri tämä ajatus inspiroi meitä luomaan tämän saavutuksen.
+
+Jokaisella uudella tasolla sinulle avautuu jotakin aiemmin piilossa ollutta. Toivomme, että nämä löydöt eivät ainoastaan ilahduta sinua vaan ovat myös hyödyksi tiedon ja ymmärryksen tiellä.
 
 ## Ohjelman tila {#program-status}
 
