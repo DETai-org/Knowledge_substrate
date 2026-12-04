@@ -31,11 +31,15 @@ Jokainen kymmenen uutta eri käyttäjää, jotka avaavat PiQ:n voimassa olevan l
 
 ### Mistä linkki löytyy ja miten sitä käytetään {#sharing}
 
-Oma suosittelulinkki -painike kopioi henkilökohtaisen linkin leikepöydälle. Jaa se ystäville. Kun jaat kirjaston kirjan Stories-tarinana tai käytät muuta tuettua PiQ-jakotapaa, henkilökohtainen tunniste lisätään automaattisesti. Kirjalinkki avaa kirjakortin. ShadeTunesin ja henkilökohtaisten kirjojen kutsut vanhenevat 48 tunnin ja 2 minuutin kuluttua luomisesta. Katselu ei anna kuunteluoikeutta. Tallennetut toiveet säilyvät.
+Avaa saavutuskortti Telegramissa ja valitse Kopioi linkkini. DETai Accountin Etsi oma linkkini -toiminto vie botin oikeaan osioon. Jaa linkki ystäville. Tuetut PiQ-jakotavat lisäävät henkilökohtaisen tunnisteen automaattisesti.
+
+### Tutustu PiQ:hun kirjan kautta {#book-first-onboarding}
+
+Joskus löytöretki alkaa yhdestä kirjasta. Jaa kirja kirjastostasi: vastaanottaja voi tutustua sen korttiin ΨTunesissa ilman DETai Accountia ja valita Haluan tämän kirjan. Uuden käyttäjän ensimmäinen vahvistettu saapuminen kerryttää edistymistäsi. Katselu ei anna kuunteluoikeutta. ShadeTunesin ja henkilökohtaisten kirjojen kutsut vanhenevat 48 tunnin ja 2 minuutin kuluttua luomisesta; tallennetut toiveet säilyvät [toivelistalla](../psi-tunes/index.md#wishlist).
 
 ### Mitkä suosittelut lasketaan {#referral-arrived}
 
-Uuden käyttäjän ensimmäinen voimassa oleva ja vahvistettu saapuminen lasketaan. Toistuvat ja omat avaukset, nykyiset PiQ-käyttäjät sekä keinotekoinen liikenne eivät kerrytä edistymistä. Toinen linkki ei muuta kohdistusta. Epäilyttävät tapahtumat voidaan tarkistaa; seuraa vahvistettua edistymistä.
+Uuden käyttäjän ensimmäinen voimassa oleva ja vahvistettu saapuminen lasketaan. Toistuvat ja omat avaukset, nykyiset PiQ-käyttäjät sekä keinotekoinen liikenne eivät kerrytä edistymistä. Toinen linkki ei muuta kohdistusta. Epäilyttävät tapahtumat voidaan tarkistaa; seuraa vahvistettua edistymistä. Virheellinen linkki ei yksin muuta uuden käyttäjän asemaa. Suuri suosittelujen määrä ei itsessään ole rikkomus.
 
 ## Palkinto {#reward-description}
 
