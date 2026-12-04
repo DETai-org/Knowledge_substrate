@@ -33,6 +33,8 @@ Maksulliset palvelut hinnoitellaan [PsyTok-yksiköissä](../../../../company-and
 
 Tallenna kirjat, joihin haluat palata, valitsemalla jaetulla kirjakortilla Haluan tämän kirjan. Voit lisätä ja poistaa toiveita; vieraana tallennetut toiveet säilyvät, kun yhdistät myöhemmin DETai Accountin. Toive ei ole ostos eikä kuunteluoikeus.
 
+Toivelistasi on yhdessä kiinnitetyssä Telegram-botin viestissä, ei erillisessä ΨTunes-näkymässä. Jaetun kirjakortin Haluan tämän kirjan -valinnan lisäksi voit lisätä toiveen uuden äänikielen pyynnön ilmoituksesta valitsemalla Lisää toivelistalle. Teoksen eri kielet näkyvät lippuina samalla rivillä. Avattavasta osiosta voit lukea lisää, keskustella ChatGPT:n kanssa tai poistaa teoksen numeron perusteella. Toiveen poistaminen ei peruuta kielipyyntöä. Jos viesti katoaa, käytä komentoa `/wishlist`. Rajoitettujen kirjojen tiedot näkyvät vain, jos sinulla on niihin itsenäinen käyttöoikeus.
+
 Kun saavutat seuraavan [Varjo voimavarana](../achievements/shade-resource.md#claim-reward) -tason, toiveesi voivat tehdä ShadeTunesissa odottavasta yllätyksestä entistä mieluisamman. Jo avatut kirjat säilyvät ennallaan.
 
 Ominaisuutta valmistellaan; tarkista saatavuus sovelluksesta.
