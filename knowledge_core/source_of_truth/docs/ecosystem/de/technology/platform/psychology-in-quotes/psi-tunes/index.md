@@ -29,6 +29,14 @@ Kostenpflichtige Dienste werden in [PsyTok](../../../../company-and-economy/psyt
 - Abonnementbücher sind während des Abonnements verfügbar; frühere Auswahlen bleiben bei Verlängerung bestehen. Hinzufügen oder Ersetzen verbraucht eine Auswahl. Separat erworbene und vorbereitete eigene Materialien bleiben gemäß Fassungsrechten in der Bibliothek.
 - Registrierte Free-Nutzende können Materialien mit PsyTok erwerben oder vorbereiten, soweit Rechte und Aktion verfügbar sind. Kontingente, Buchplätze, Auswahlen und Podcastgrößen in der aktuellen Policy prüfen.
 
+## Wishlist – Wunschliste {#wishlist}
+
+Merke dir Bücher über Ich möchte dieses Buch auf einer geteilten Buchkarte. Wünsche lassen sich hinzufügen und entfernen; als Gast gespeicherte Wünsche bleiben beim Verknüpfen des DETai Account erhalten. Ein Wunsch ist weder ein Kauf noch ein Hörrecht.
+
+Wenn du die nächste Stufe von [Der Schatten als Ressource](../achievements/shade-resource.md#claim-reward) erreichst, können deine Wünsche die Überraschung in ShadeTunes noch schöner machen. Bereits freigeschaltete Bücher bleiben unverändert.
+
+Die Funktion wird vorbereitet; prüfe die Verfügbarkeit in der App.
+
 ## Bücher erwerben {#work-acquisition}
 
 Wenn du ein Buch aus der Weltsammlung oder Shade Tunes dauerhaft erwirbst, erhältst du in deiner Bibliothek Hörzugang zum Werk und nicht nur zu einer ausgewählten Sprache. Dazu gehören alle zulässigen veröffentlichten regulären Sprachausgaben, auch solche, die künftig erscheinen. Ein Sprachwechsel erfordert keinen erneuten Kauf. Dasselbe gilt für Katalogbücher, die du als Geschenk oder Belohnung erhältst.
