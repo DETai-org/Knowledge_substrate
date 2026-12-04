@@ -33,6 +33,8 @@ Paid services use [PsyTok](../../../../company-and-economy/psytok.md). Included 
 
 Save books you would like to return to by selecting I want this book on a shared book card. You can add or remove wishes; guest wishes remain when you link your DETai Account. A wish is not a purchase or listening entitlement.
 
+Your wishlist lives in one pinned message in the Telegram bot, not in a separate ΨTunes screen. Besides I want this book on a shared card, you can select Add to wishlist in a notification about a requested audio language. Several languages of a work appear as flags on one line. The expandable section lets you learn about the wishlist, discuss it with ChatGPT or remove a work by number. Removing a wish does not cancel the language request. If the message is lost, use `/wishlist`. Restricted book details appear only when you have independent access.
+
 When you reach another [Shadow as a Resource](../achievements/shade-resource.md#claim-reward) level, your wishes can make the surprise awaiting you in ShadeTunes even more delightful. Previously unlocked books remain unchanged.
 
 This feature is being prepared; check availability in the app.
