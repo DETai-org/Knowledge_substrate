@@ -17,7 +17,13 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 Not everything worth discovering lies in the light.
 
-Some discoveries change how you see the world you thought you knew. With each new level, you’ll uncover what once remained hidden.
+We deliberately leave some aspects of this achievement and its rewards undisclosed. There is a special value in discovering something new for yourself.
+
+If you are familiar with Carl Gustav Jung’s analytical psychology, you probably know that the shadow conceals not only what we avoid, but also potential we have yet to discover.
+
+It was this idea that inspired us to create this achievement.
+
+With every new level, something previously hidden will open up to you. We hope these discoveries will be not only enjoyable, but also valuable on your journey of discovery.
 
 ## Program status {#program-status}
 
