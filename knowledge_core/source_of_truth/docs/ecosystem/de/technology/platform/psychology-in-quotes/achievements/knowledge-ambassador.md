@@ -31,11 +31,15 @@ Je zehn neue, unterschiedliche Nutzer, die PiQ über Ihre gültigen Links öffne
 
 ### Wo Sie Ihren Link finden und verwenden {#sharing}
 
-Die Schaltfläche Mein Empfehlungslink kopiert Ihren persönlichen Link in die Zwischenablage. Teilen Sie ihn mit Freunden. Beim Teilen von Bibliotheksbüchern in Stories und anderen unterstützten PiQ-Funktionen wird die Zuordnung automatisch ergänzt. Buchlinks öffnen die Buchkarte. Einladungen zu ShadeTunes und persönlichen Büchern enden 48 Stunden und 2 Minuten nach Erstellung. Die Ansicht gewährt kein Hörrecht. Gespeicherte Wünsche bleiben erhalten.
+Öffnen Sie die Erfolgskarte in Telegram und wählen Sie Meinen Link kopieren. Im DETai Account führt Meinen Link finden zum passenden Bereich des Bots. Teilen Sie den Link mit Freunden. Unterstützte PiQ-Funktionen ergänzen die persönliche Zuordnung automatisch.
+
+### PiQ durch ein Buch entdecken {#book-first-onboarding}
+
+Manchmal beginnt eine Entdeckungsreise mit einem einzigen Buch. Teilen Sie ein Buch aus Ihrer Bibliothek: Andere können seine Karte in ΨTunes auch ohne DETai Account ansehen und Ich möchte dieses Buch wählen. Der erste bestätigte Besuch eines neuen Nutzers zählt zum Fortschritt. Die Ansicht gewährt kein Hörrecht. Einladungen zu ShadeTunes und persönlichen Büchern enden 48 Stunden und 2 Minuten nach Erstellung; gespeicherte Wünsche bleiben in der [Wunschliste](../psi-tunes/index.md#wishlist).
 
 ### Welche Empfehlungen zählen {#referral-arrived}
 
-Es zählt der erste gültige, bestätigte Besuch eines neuen Nutzers. Wiederholungen, eigene Aufrufe, bestehende PiQ-Nutzer und künstlicher Traffic zählen nicht. Andere Links überschreiben die Zuordnung nicht. Verdächtige Ereignisse können geprüft werden; maßgeblich ist der bestätigte Fortschritt.
+Es zählt der erste gültige, bestätigte Besuch eines neuen Nutzers. Wiederholungen, eigene Aufrufe, bestehende PiQ-Nutzer und künstlicher Traffic zählen nicht. Andere Links überschreiben die Zuordnung nicht. Verdächtige Ereignisse können geprüft werden; maßgeblich ist der bestätigte Fortschritt. Ein ungültiger Link allein ändert den Status als neuer Nutzer nicht. Viele Empfehlungen sind für sich genommen kein Verstoß.
 
 ## Belohnung {#reward-description}
 
