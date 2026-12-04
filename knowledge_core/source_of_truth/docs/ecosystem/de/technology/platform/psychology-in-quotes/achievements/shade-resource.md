@@ -57,6 +57,8 @@ Nach den vorbereiteten Regeln ist eine Erhöhung höchstens alle 30 Tage möglic
 
 Die Stufen öffnen entsprechende Bereiche des ShadeTunes-Katalogs zum Ansehen und Erwerb zulässiger Bücher; sie schenken nicht den gesamten Katalog. PiQ prüft den Zugriff. Ein Tarifwechsel entzieht nicht allein eine erreichte Stufe oder dauerhaft erworbene Rechte. Neue Erwerbungen hängen von den geltenden Regeln und der Verfügbarkeit ab.
 
+Künftige Entdeckungen in ShadeTunes können persönlicher werden: Bücher auf deiner [Wunschliste](../psi-tunes/index.md#wishlist) können die Überraschung bei der nächsten Stufe noch schöner machen. Bereits freigeschaltete Bücher bleiben unverändert; ein Wunsch ist kein kostenloser Erwerb und kein Hörrecht.
+
 [Fortschritt prüfen](index.md#where-to-find).
 
 ## Glückwunsch beim Erreichen des Erfolgs {#congratulations}
