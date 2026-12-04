@@ -29,6 +29,14 @@ Paid services use [PsyTok](../../../../company-and-economy/psytok.md). Included 
 - Subscription books are available during the subscription; previous selections remain on renewal. Adding or replacing a book consumes a selection allowance. Separately acquired and prepared personal materials remain in the library subject to edition rights.
 - Registered Free users can acquire and prepare materials with PsyTok when entitled and available. Check current policy for quotas, book slots, selections and podcast size.
 
+## Wishlist {#wishlist}
+
+Save books you would like to return to by selecting I want this book on a shared book card. You can add or remove wishes; guest wishes remain when you link your DETai Account. A wish is not a purchase or listening entitlement.
+
+When you reach another [Shadow as a Resource](../achievements/shade-resource.md#claim-reward) level, your wishes can make the surprise awaiting you in ShadeTunes even more delightful. Previously unlocked books remain unchanged.
+
+This feature is being prepared; check availability in the app.
+
 ## Acquiring books {#work-acquisition}
 
 When you permanently acquire a book from the world collection or Shade Tunes, you gain listening access to the work in your library, not just to one selected language. This includes all eligible published standard language editions, including those released in the future. You do not need to buy the book again to switch languages. The same principle applies to catalog books received as gifts or rewards.
