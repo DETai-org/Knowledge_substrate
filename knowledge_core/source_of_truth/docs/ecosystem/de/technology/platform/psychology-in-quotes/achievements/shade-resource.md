@@ -17,7 +17,13 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 Nicht alles, was es zu entdecken lohnt, liegt im Licht.
 
-Manche Entdeckungen lassen die vertraute Welt ganz anders erscheinen. Mit jeder neuen Stufe entdeckst du, was zuvor verborgen blieb.
+Wir lassen einige Besonderheiten dieses Erfolgs und seiner Belohnungen bewusst im Verborgenen. Denn es hat einen besonderen Wert, Neues selbst zu entdecken.
+
+Wenn du mit der analytischen Psychologie Carl Gustav Jungs vertraut bist, weißt du wahrscheinlich, dass sich im Schatten nicht nur das verbirgt, was wir meiden, sondern auch Potenzial, das wir erst noch entdecken müssen.
+
+Genau diese Idee hat uns zu diesem Erfolg inspiriert.
+
+Mit jeder neuen Stufe erschließt sich dir etwas, das zuvor verborgen war. Wir hoffen, dass diese Entdeckungen dir nicht nur Freude bereiten, sondern auch auf deinem Erkenntnisweg wertvoll sind.
 
 ## Programmstatus {#program-status}
 
