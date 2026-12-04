@@ -11,13 +11,7 @@ translation_of: /ru/technology/platform/psychology-in-quotes/collection-and-plan
 
 ## Vieras, osallistuja ja tilaaja ovat eri asioita
 
-- **Public on vierastila.** Se on käytössä, kun nykyinen näkymä ei tunnista DETai-tiliäsi, esimerkiksi jos et ole kirjautunut sivustolle tai yhdistänyt Telegramia. Tili voi silti olla jo olemassa. Vierastilassa voit tarkastella kokoelmaa ja vesileimattuja käännöksiä, tallentaa pienen määrän suosikkeja ja kokeilla väliaikaista sitaattikorttia, jos nämä toiminnot ovat jo käytössä kyseisessä bottiversiossa.
-- **Free on PiQ:n maksuton perustaso.** Se on käytössä kirjautumisen tai Telegramin yhdistämisen jälkeen, jos tunnistetulla tilillä ei ole aktiivista Plus- tai Pro-tilausta. Kokoelmasi ja oma aineistosi säilyvät tililläsi.
-- **Plus / Pro:** osallistujat, joilla on kyseisen tuotteen laajennetut oikeudet. He ovat **samoja ekosysteemin osallistujia**, eivät erillisiä jäsenluokkia. Free-käyttäjän ei tarvitse päivittää maksulliseen tilaukseen kuuluakseen DETain yhteiseen käyttäjäympäristöön.
-
-**Tutustu ensin ja luo Account tarvittaessa.** [Vertaile Free / Plus / Pro -tasoja verkkosivulla](https://detai-x.com/fi/technology/platform/psychology-in-quotes#piq-plans). Käyttäjätilin avaaminen tai yhdistäminen ei tarkoita markkinointitilausta eikä julkaise yksityisiä sitaatteja ilman käyttäjän tahtoa.
-
-**Vierastilasta:** käytössä olevat vierastoiminnot ja niiden ajantasaiset rajoitukset näytetään suoraan tuotteessa. Ne voivat vaihdella bottiversioittain.
+Public-, Free-, Plus- ja Pro-tasojen erot ja maksuttoman tilin hyödyt selitetään kohdassa [Miksi tarvitsen DETai Account -tilin?](getting-started.md#why-account). Ajantasaiset vierastoiminnot ja rajoitukset näkyvät tuotteessa. Tilisivun avaaminen tai tilin yhdistäminen ei tarkoita markkinointitilausta eikä julkaise yksityisiä sitaatteja ilman käyttäjän tahtoa.
 
 ## Käsitteet, jotka on hyvä erottaa toisistaan {#piq-collection-terms}
 
