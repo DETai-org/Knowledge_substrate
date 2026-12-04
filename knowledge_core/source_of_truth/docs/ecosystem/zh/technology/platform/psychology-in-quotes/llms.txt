@@ -30,6 +30,9 @@
 - [更换 DETai 头像](https://docs.detai-x.com/zh/technology/platform/detai-account/#profile-photo)
 - [绑定 Telegram 后会保留什么](https://docs.detai-x.com/zh/technology/platform/psychology-in-quotes/getting-started/#guest-transfer)
 
+- [Wishlist — 愿望清单](https://docs.detai-x.com/zh/technology/platform/psychology-in-quotes/psi-tunes/#wishlist): 保存感兴趣的图书，与 ShadeTunes 和阴影即资源成就相关；不授予收听权限。功能正在准备中。
+- [知识大使](https://docs.detai-x.com/zh/technology/platform/psychology-in-quotes/achievements/knowledge-ambassador/#sharing): 个人链接仅在 Telegram 中获取，通过图书认识产品、已确认推荐及奖励。
+
 ## 实时数据
 
 - [套餐比较](https://detai-x.com/zh/technology/platform/psychology-in-quotes#piq-plans): Free / Plus / Pro 可视化比较
