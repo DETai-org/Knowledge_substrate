@@ -33,6 +33,8 @@ Kostenpflichtige Dienste werden in [PsyTok](../../../../company-and-economy/psyt
 
 Merke dir Bücher über Ich möchte dieses Buch auf einer geteilten Buchkarte. Wünsche lassen sich hinzufügen und entfernen; als Gast gespeicherte Wünsche bleiben beim Verknüpfen des DETai Account erhalten. Ein Wunsch ist weder ein Kauf noch ein Hörrecht.
 
+Deine Wunschliste befindet sich in einer angehefteten Nachricht im Telegram-Bot, nicht in einem eigenen ΨTunes-Bereich. Neben Ich möchte dieses Buch auf einer geteilten Buchkarte kannst du in der Benachrichtigung über eine gewünschte Audiosprache Zur Wunschliste hinzufügen wählen. Mehrere Sprachen eines Werks erscheinen als Flaggen in einer Zeile. Im aufklappbaren Abschnitt kannst du mehr erfahren, mit ChatGPT darüber sprechen oder ein Werk über seine Nummer entfernen. Das Entfernen eines Wunsches storniert die Sprachanfrage nicht. Falls die Nachricht verloren geht, nutze `/wishlist`. Informationen zu gesperrten Büchern erscheinen nur bei eigenständigem Zugang.
+
 Wenn du die nächste Stufe von [Der Schatten als Ressource](../achievements/shade-resource.md#claim-reward) erreichst, können deine Wünsche die Überraschung in ShadeTunes noch schöner machen. Bereits freigeschaltete Bücher bleiben unverändert.
 
 Die Funktion wird vorbereitet; prüfe die Verfügbarkeit in der App.
