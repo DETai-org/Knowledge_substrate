@@ -31,11 +31,15 @@ Every ten unique new users who open PiQ through your valid links earn the next l
 
 ### Where to find and use your link {#sharing}
 
-The My referral link button on the achievement card copies your personal link to the clipboard. Share it with friends. When sharing library books to Stories or using other supported PiQ sharing options, personal attribution is added automatically. A book link opens its card; invitations to ShadeTunes and personal books expire 48 hours and 2 minutes after issuance. Viewing the card does not grant listening rights. Saved wishes remain in the wishlist.
+Open the achievement card in Telegram and select Copy my link. In DETai Account, Find my link opens the relevant section of the bot. Share your link with friends. Supported PiQ sharing options automatically include personal attribution.
+
+### Discovering PiQ through a book {#book-first-onboarding}
+
+Sometimes discovery begins with a single book. Share a book from your library so another person can explore its card in ΨTunes, even without a DETai Account, and select I want this book. A new user's first confirmed arrival counts towards your progress. Viewing a card grants no listening rights. ShadeTunes and personal book invitations expire 48 hours and 2 minutes after issuance; saved wishes remain in the [wishlist](../psi-tunes/index.md#wishlist).
 
 ### Which referrals count {#referral-arrived}
 
-The first valid arrival of a new user confirmed by the system counts. Repeat visits, self-referrals, existing PiQ users and artificial traffic do not count. Another link cannot overwrite the attribution. Suspicious events may await review; check confirmed progress rather than click counts.
+The first valid arrival of a new user confirmed by the system counts. Repeat visits, self-referrals, existing PiQ users and artificial traffic do not count. Another link cannot overwrite the attribution. Suspicious events may await review; check confirmed progress rather than click counts. An invalid link alone does not remove new-user eligibility. A high number of referrals is not itself a violation.
 
 ## Reward {#reward-description}
 
