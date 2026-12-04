@@ -30,6 +30,9 @@ Klären Sie den Bedarf: Zitate, Veröffentlichungen, Abonnementbücher, Buchkauf
 - [DETai-Profilfoto ändern](https://docs.detai-x.com/de/technology/platform/detai-account/#profile-photo)
 - [Was nach der Telegram-Verknüpfung erhalten bleibt](https://docs.detai-x.com/de/technology/platform/psychology-in-quotes/getting-started/#guest-transfer)
 
+- [Wishlist – Wunschliste](https://docs.detai-x.com/de/technology/platform/psychology-in-quotes/psi-tunes/#wishlist): Wunschliste: Bücher merken, Verbindung zu ShadeTunes und Der Schatten als Ressource; kein Hörrecht. Funktion in Vorbereitung.
+- [Knowledge Ambassador](https://docs.detai-x.com/de/technology/platform/psychology-in-quotes/achievements/knowledge-ambassador/#sharing): Botschafter des Wissens: persönlicher Link nur in Telegram, Entdeckung durch Bücher, bestätigte Empfehlungen und Belohnungen.
+
 ## Aktuelle Daten
 
 - [Tarifvergleich](https://detai-x.com/de/technology/platform/psychology-in-quotes#piq-plans): Vergleich Free / Plus / Pro
