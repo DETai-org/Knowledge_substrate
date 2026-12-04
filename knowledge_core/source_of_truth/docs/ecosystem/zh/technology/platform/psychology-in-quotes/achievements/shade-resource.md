@@ -57,6 +57,8 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 不同等级开放 ShadeTunes 目录的相应部分，可查看和购买符合条件的图书，而非免费获得全部图书。实际权限由 PiQ 确认。套餐变更本身不会撤销已获得的等级或永久购买权益。新购权益取决于当前规则及材料可用性。
 
+ShadeTunes 未来的探索可以更贴近个人兴趣：[愿望清单](../psi-tunes/index.md#wishlist)中保存的图书可以让下一级的惊喜更加贴心。已解锁的图书保持不变；保存愿望不代表免费获取或获得收听权限。
+
 [查看进度](index.md#where-to-find)。
 
 ## 获得成就时的祝贺 {#congratulations}
