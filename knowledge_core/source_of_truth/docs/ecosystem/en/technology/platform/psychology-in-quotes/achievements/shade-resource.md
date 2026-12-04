@@ -57,6 +57,8 @@ The prepared rules permit an increase no more than once every 30 days. Verified 
 
 Levels unlock access to corresponding parts of the ShadeTunes catalog, allowing you to view and acquire eligible books rather than giving all books away for free. PiQ checks actual access. A change of subscription does not by itself revoke an earned level or permanent acquired rights. New acquisitions depend on the program and current availability.
 
+Future discoveries in ShadeTunes can become more personal: books saved in your [wishlist](../psi-tunes/index.md#wishlist) can make the surprise at your next level even more delightful. Previously unlocked books remain unchanged; a wish is not a free acquisition or listening entitlement.
+
 [Check progress](index.md#where-to-find).
 
 ## Congratulations upon earning the achievement {#congratulations}
