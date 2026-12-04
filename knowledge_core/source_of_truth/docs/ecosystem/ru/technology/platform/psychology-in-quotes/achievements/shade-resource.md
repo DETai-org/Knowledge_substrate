@@ -12,7 +12,7 @@ classification:
   audiences: [public, product, support, agents]
 descriptive:
   id: piq-achievements-shade-resource
-  version: v3
+  version: v4
   status: draft
   date_ymd: 2026-11-29
 governance:
@@ -33,7 +33,7 @@ achievement_content:
   product: psychology-in-quotes
   code: shade-resource
   ruleVersion: 1
-  publicationVersion: 3
+  publicationVersion: 4
   reward: null
 ---
 
@@ -88,6 +88,8 @@ achievement_content:
 ## Награда — ShadeTunes {#claim-reward}
 
 Уровни открывают соответствующие части каталога ShadeTunes. Это право видеть и приобретать допустимые книги, а не бесплатное получение всех книг каталога. Конкретный доступ проверяет продукт. Уже присвоенный уровень и постоянные приобретённые права не отзываются только из-за смены тарифа. Новые покупки и доступность материалов определяются текущей программой и интерфейсом.
+
+Будущие открытия в ShadeTunes смогут стать ещё более личными: книги, которые вы сохранили в [списке желаний](../psi-tunes/index.md#wishlist), помогут сделать сюрприз при новом уровне особенно приятным. Уже открытые книги сохраняются; список желаний не даёт права на бесплатное приобретение или прослушивание.
 
 [Где проверить прогресс](index.md#where-to-find).
 
