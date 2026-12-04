@@ -30,6 +30,9 @@ Identify the user's goal: quotes and publishing, subscription books, buying book
 - [Change your DETai profile photo](https://docs.detai-x.com/en/technology/platform/detai-account/#profile-photo)
 - [What carries over after linking Telegram](https://docs.detai-x.com/en/technology/platform/psychology-in-quotes/getting-started/#guest-transfer)
 
+- [Wishlist](https://docs.detai-x.com/en/technology/platform/psychology-in-quotes/psi-tunes/#wishlist): Wishlist: saving books, future ShadeTunes discoveries and Shadow as a Resource; not a listening entitlement. Feature in preparation.
+- [Knowledge Ambassador](https://docs.detai-x.com/en/technology/platform/psychology-in-quotes/achievements/knowledge-ambassador/#sharing): Knowledge Ambassador: personal link in Telegram only, book-first discovery, confirmed referrals and rewards.
+
 ## Current data
 
 - [Plan comparison](https://detai-x.com/en/technology/platform/psychology-in-quotes#piq-plans): Human-readable Free / Plus / Pro comparison
