@@ -31,13 +31,33 @@ Kostenpflichtige Dienste werden in [PsyTok](../../../../company-and-economy/psyt
 
 ## Wishlist – Wunschliste {#wishlist}
 
-Merke dir Bücher über Ich möchte dieses Buch auf einer geteilten Buchkarte. Wünsche lassen sich hinzufügen und entfernen; als Gast gespeicherte Wünsche bleiben beim Verknüpfen des DETai Account erhalten. Ein Wunsch ist weder ein Kauf noch ein Hörrecht.
+Deine Wunschliste ist deine persönliche Auswahl an Büchern, die du später hören möchtest. Weckt ein Buch dein Interesse, kannst du es dir merken und zu einem späteren Zeitpunkt darauf zurückkommen.
 
-Deine Wunschliste befindet sich in einer angehefteten Nachricht im Telegram-Bot, nicht in einem eigenen ΨTunes-Bereich. Neben Ich möchte dieses Buch auf einer geteilten Buchkarte kannst du in der Benachrichtigung über eine gewünschte Audiosprache Zur Wunschliste hinzufügen wählen. Mehrere Sprachen eines Werks erscheinen als Flaggen in einer Zeile. Im aufklappbaren Abschnitt kannst du mehr erfahren, mit ChatGPT darüber sprechen oder ein Werk über seine Nummer entfernen. Das Entfernen eines Wunsches storniert die Sprachanfrage nicht. Falls die Nachricht verloren geht, nutze `/wishlist`. Informationen zu gesperrten Büchern erscheinen nur bei eigenständigem Zugang.
+### Ein Buch hinzufügen
 
-Wenn du die nächste Stufe von [Der Schatten als Ressource](../achievements/shade-resource.md#claim-reward) erreichst, können deine Wünsche die Überraschung in ShadeTunes noch schöner machen. Bereits freigeschaltete Bücher bleiben unverändert.
+Vielleicht teilt jemand ein Hörbuch in Telegram Stories oder schickt dir einen Link dazu. Öffne den Link, entdecke das Buch und wähle die goldene Schaltfläche **„Ich möchte dieses Buch“**. Der Bot speichert deinen Wunsch und zeigt deine Liste in einer angehefteten Nachricht in deinem privaten Chat.
 
-Die Funktion wird vorbereitet; prüfe die Verfügbarkeit in der App.
+Du kannst auch ohne Registrierung im [Gastmodus](../getting-started.md#why-account) beginnen. Wenn du Telegram mit deinem [DETai Account](../../detai-account/index.md) verknüpfst, bleiben deine Wünsche erhalten.
+
+### Was die Flaggen bedeuten
+
+Jede Zeile enthält Buchtitel, Autor und die Sprache, in der du das Buch hören möchtest. 🇷🇺 steht beispielsweise für Russisch und 🇬🇧 für Englisch. Möchtest du dasselbe Buch in mehreren Sprachen hören, erscheinen die entsprechenden Flaggen in einer Zeile.
+
+Wenn du in ΨTunes eine Vertonung in einer neuen Sprache anfragst, kannst du in der Benachrichtigung dazu **„Zur Wunschliste hinzufügen“** wählen.
+
+### Deine Wunschliste nutzen
+
+Öffne die angeheftete Nachricht des Bots und klappe den Bereich unter der Liste auf. Dort findest du drei Schaltflächen:
+
+- **„Was ist die Wunschliste?“** öffnet diesen Abschnitt. Vielleicht bist du genau so hierhergekommen!
+- **„Mit ChatGPT besprechen“** öffnet eine vorbereitete Anfrage für ein Gespräch über die Wunschliste und ihre Verbindung zu den Erfolgen in ΨTunes.
+- **„Wunschliste bearbeiten“** lässt dich ein Buch entfernen: Antworte dem Bot mit der Nummer des Buchs in der Liste.
+
+Findest du die Nachricht nicht, sende dem Bot den Befehl `/wishlist`. Gespeicherte Buchtitel bleiben in der Liste, auch wenn der ursprüngliche Link abläuft.
+
+### Ein kleiner Ausblick
+
+Deine Wunschliste bietet auch die Möglichkeit, zukünftige Entdeckungen persönlicher zu gestalten. Wenn du die nächste Stufe von [Der Schatten als Ressource](../achievements/shade-resource.md#claim-reward) erreichst, helfen deine Wünsche ShadeTunes dabei, eine noch schönere Überraschung für dich vorzubereiten. Was genau dich erwartet, bleibt vorerst ein Geheimnis.
 
 ## Bücher erwerben {#work-acquisition}
 

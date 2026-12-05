@@ -31,13 +31,33 @@ Paid services use [PsyTok](../../../../company-and-economy/psytok.md). Included 
 
 ## Wishlist {#wishlist}
 
-Save books you would like to return to by selecting I want this book on a shared book card. You can add or remove wishes; guest wishes remain when you link your DETai Account. A wish is not a purchase or listening entitlement.
+Your wishlist is a personal selection of books you would like to listen to in the future. If a book catches your attention, save it so you can remember it and return to it later.
 
-Your wishlist lives in one pinned message in the Telegram bot, not in a separate ΨTunes screen. Besides I want this book on a shared card, you can select Add to wishlist in a notification about a requested audio language. Several languages of a work appear as flags on one line. The expandable section lets you learn about the wishlist, discuss it with ChatGPT or remove a work by number. Removing a wish does not cancel the language request. If the message is lost, use `/wishlist`. Restricted book details appear only when you have independent access.
+### How to add a book
 
-When you reach another [Shadow as a Resource](../achievements/shade-resource.md#claim-reward) level, your wishes can make the surprise awaiting you in ShadeTunes even more delightful. Previously unlocked books remain unchanged.
+Imagine someone shares an audiobook in Telegram Stories or sends you a link to it. Open the link, explore the book, and select the gold **“I want this book”** button. The bot saves your wish and shows your list in a pinned message in your private chat.
 
-This feature is being prepared; check availability in the app.
+You can start in [guest mode](../getting-started.md#why-account), without registering. When you link Telegram to your [DETai Account](../../detai-account/index.md), your saved wishes stay with you.
+
+### What the flags mean
+
+Each line shows the title, author and language in which you would like to listen. For example, 🇷🇺 means Russian and 🇬🇧 means English. If you wish to listen to the same book in several languages, their flags appear on one line.
+
+If you request narration in a new language in ΨTunes, select **“Add to wishlist”** in the notification about your request to save that wish as well.
+
+### How to use your list
+
+Open the bot's pinned message and expand the section below the list. There are three buttons:
+
+- **“What is the wishlist?”** opens this section. Perhaps that's how you arrived here!
+- **“Discuss with ChatGPT”** opens a ready-made prompt to start a conversation about the wishlist and its connection with ΨTunes achievements.
+- **“Edit wishlist”** lets you remove a book by replying to the bot with its number in the list.
+
+If you cannot find the message, send the bot the `/wishlist` command. Saved book titles remain in your list even when the link through which you discovered them expires.
+
+### A little about future discoveries
+
+Your wishlist also offers a small opportunity to make future discoveries more personal. When you reach the next level of [Shadow as a Resource](../achievements/shade-resource.md#claim-reward), your wishes help ShadeTunes prepare an even more delightful surprise for you. Let's keep its details a mystery for now.
 
 ## Acquiring books {#work-acquisition}
 
