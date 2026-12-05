@@ -31,13 +31,33 @@ Maksulliset palvelut hinnoitellaan [PsyTok-yksiköissä](../../../../company-and
 
 ## Wishlist – toivelista {#wishlist}
 
-Tallenna kirjat, joihin haluat palata, valitsemalla jaetulla kirjakortilla Haluan tämän kirjan. Voit lisätä ja poistaa toiveita; vieraana tallennetut toiveet säilyvät, kun yhdistät myöhemmin DETai Accountin. Toive ei ole ostos eikä kuunteluoikeus.
+Toivelista on henkilökohtainen kokoelmasi kirjoista, joita haluaisit kuunnella tulevaisuudessa. Kun jokin kirja herättää kiinnostuksesi, voit tallentaa sen muistiin ja palata siihen myöhemmin.
 
-Toivelistasi on yhdessä kiinnitetyssä Telegram-botin viestissä, ei erillisessä ΨTunes-näkymässä. Jaetun kirjakortin Haluan tämän kirjan -valinnan lisäksi voit lisätä toiveen uuden äänikielen pyynnön ilmoituksesta valitsemalla Lisää toivelistalle. Teoksen eri kielet näkyvät lippuina samalla rivillä. Avattavasta osiosta voit lukea lisää, keskustella ChatGPT:n kanssa tai poistaa teoksen numeron perusteella. Toiveen poistaminen ei peruuta kielipyyntöä. Jos viesti katoaa, käytä komentoa `/wishlist`. Rajoitettujen kirjojen tiedot näkyvät vain, jos sinulla on niihin itsenäinen käyttöoikeus.
+### Kirjan lisääminen
 
-Kun saavutat seuraavan [Varjo voimavarana](../achievements/shade-resource.md#claim-reward) -tason, toiveesi voivat tehdä ShadeTunesissa odottavasta yllätyksestä entistä mieluisamman. Jo avatut kirjat säilyvät ennallaan.
+Kuvittele, että joku jakaa äänikirjan Telegram Storiesissa tai lähettää sinulle linkin siihen. Avaa linkki, tutustu kirjaan ja valitse kultainen **”Haluan tämän kirjan”** -painike. Botti tallentaa toiveesi ja näyttää listasi yksityisen keskustelusi kiinnitetyssä viestissä.
 
-Ominaisuutta valmistellaan; tarkista saatavuus sovelluksesta.
+Voit aloittaa ilman rekisteröitymistä [vierastilassa](../getting-started.md#why-account). Kun yhdistät Telegramin [DETai Account](../../detai-account/index.md) -tiliisi, tallennetut toiveesi säilyvät.
+
+### Mitä liput tarkoittavat
+
+Jokaisella rivillä näkyvät kirjan nimi, tekijä ja kieli, jolla haluaisit kuunnella kirjan. Esimerkiksi 🇷🇺 tarkoittaa venäjää ja 🇬🇧 englantia. Jos haluat kuunnella saman kirjan usealla kielellä, niiden liput näkyvät samalla rivillä.
+
+Jos pyydät ΨTunesissa kirjan ääniversiota uudella kielellä, voit valita pyyntöä koskevassa ilmoituksessa **”Lisää toivelistalle”**.
+
+### Toivelistan käyttäminen
+
+Avaa botin kiinnitetty viesti ja laajenna listan alla oleva osio. Siinä on kolme painiketta:
+
+- **”Mikä on toivelista?”** avaa tämän ohjeen. Ehkä juuri sitä kautta päädyit tänne!
+- **”Keskustele ChatGPT:n kanssa”** avaa valmiin kysymyksen, josta voit aloittaa keskustelun toivelistasta ja sen yhteydestä ΨTunesin saavutuksiin.
+- **”Muokkaa toivelistaa”** auttaa poistamaan kirjan: vastaa botille kirjan numerolla.
+
+Jos et löydä viestiä, lähetä botille komento `/wishlist`. Tallennetut kirjojen nimet säilyvät listalla, vaikka alkuperäinen linkki vanhenisi.
+
+### Hieman tulevista löydöistä
+
+Toivelista tarjoaa myös pienen mahdollisuuden tehdä tulevista löydöistä henkilökohtaisempia. Kun saavutat seuraavan [Varjo voimavarana](../achievements/shade-resource.md#claim-reward) -tason, toiveesi auttavat ShadeTunesia valmistamaan sinulle entistä mieluisamman yllätyksen. Sen sisältö jääköön vielä salaisuudeksi.
 
 ## Kirjojen hankkiminen {#work-acquisition}
 
