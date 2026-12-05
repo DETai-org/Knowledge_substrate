@@ -17,7 +17,17 @@ translation_of: /ru/technology/platform/psychology-in-quotes/getting-started/
 
 **Gastmodus Public:** Favoriten und eine temporäre eigene Karte mit Wasserzeichen, begrenzten Versuchen und Aufbewahrungsdauer. Nach Ablauf eines Zyklus kann ein neuer Versuch möglich sein. die tatsächlich geltenden Gastbeschränkungen zeigt der laufende Bot. Für Free / Plus / Pro gibt es einen [dynamischen Tarifvergleich auf der Website](https://detai-x.com/de/technology/platform/psychology-in-quotes#piq-plans).
 
-**Wann Sie ein DETai Account brauchen:** um eigene Ergebnisse über die Gastfrist hinaus zu speichern, eine PNG-Datei ohne Wasserzeichen zu erhalten, die dauerhafte Sammlung zu nutzen, Stories zu erstellen und über PiQ zu veröffentlichen. Der Account ist im Free-Tarif kostenlos; Plus/Pro regeln erweiterte Funktionen.
+### Wozu brauche ich einen DETai Account? {#why-account}
+
+Ein DETai Account ist kostenlos. Damit können Sie Ihre Materialien aufbewahren und in Telegram sowie auf der Website weiterverwenden. Sie können eine dauerhafte Sammlung nutzen, Zitatbilder ohne Wasserzeichen erhalten, Stories erstellen und im Rahmen Ihrer Rechte und Kontingente Inhalte veröffentlichen. Der Basiszugang in ΨTunes umfasst auch detaillierte Informationen zu verfügbaren Büchern. Dadurch entstehen nicht automatisch Hörrechte oder Zugang zu gesperrten Büchern.
+
+**Public ist der Gastmodus.** Er gilt, wenn die aktuelle Oberfläche deinen DETai Account nicht erkennt, etwa weil du auf der Website nicht angemeldet bist oder Telegram noch nicht verbunden hast. Ein Konto kann bereits bestehen. **Free ist der kostenlose Basistarif von PiQ.** Er gilt nach der Anmeldung oder Telegram-Verknüpfung, wenn für das erkannte Konto kein aktives Plus- oder Pro-Abo besteht.
+
+[Aktuelle Tarife, Funktionen und Limits →](https://detai-x.com/de/technology/platform/psychology-in-quotes#piq-plans)
+
+**Plus / Pro** erweitern die Funktionen desselben Produkts; sie sind keine separate Mitgliedschaft im Ökosystem. Für Free ist kein kostenpflichtiges Abonnement erforderlich.
+
+[Account in Telegram erstellen oder verbinden](https://t.me/detai_hub_bot?start=src_piq_account_entry_de).
 
 1. Wählen Sie in PiQ **„DETai Hub öffnen“**, wenn Sie zum Verbinden eines Accounts eingeladen werden. Der Wechsel zum Hub allein registriert niemanden und verbindet keine Konten.
 2. Ist Telegram bereits mit einem DETai Account verknüpft, zeigt Hub dieses Konto. Andernfalls wählen Sie: **Account direkt im Hub erstellen** oder **ein bereits auf der Website angelegtes Konto verbinden**.
@@ -25,10 +35,6 @@ translation_of: /ru/technology/platform/psychology-in-quotes/getting-started/
 4. Kehren Sie zu PiQ zurück. **Bei Ihrer nächsten normalen Aktion wird die Verknüpfung automatisch geprüft**; zulässige Gastdaten können dann in die dauerhafte Sammlung übernommen werden. „Verbindung prüfen“ aktualisiert die Ansicht sofort, ist aber optional. Öffnen Sie anschließend „Einstellungen“ → „Mein Abonnement“: Ein kostenloser Account bietet Free, nicht Plus oder Pro.
 
 Beim ersten Übergang kann Hub die **Oberflächensprache von PiQ** übernehmen. Hat Hub bereits eine gespeicherte Spracheinstellung, bleibt diese vorrangig. Weder die Sprache des Zitats oder seiner Übersetzung noch die Profilsprache des Accounts ändert sich dadurch.
-
-**Public ist der Gastmodus.** Er gilt, wenn die aktuelle Oberfläche deinen DETai Account nicht erkennt, etwa weil du auf der Website nicht angemeldet bist oder Telegram noch nicht verbunden hast. Ein Konto kann bereits bestehen. **Free ist der kostenlose Basistarif von PiQ.** Er gilt nach der Anmeldung oder Telegram-Verknüpfung, wenn für das erkannte Konto kein aktives Plus- oder Pro-Abo besteht.
-
-[Aktuelle Tarife, Funktionen und Limits →](https://detai-x.com/de/technology/platform/psychology-in-quotes#piq-plans)
 
 ### Was nach der Telegram-Verknüpfung erhalten bleibt {#guest-transfer}
 

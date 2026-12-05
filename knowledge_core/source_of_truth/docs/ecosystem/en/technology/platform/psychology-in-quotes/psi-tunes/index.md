@@ -29,6 +29,16 @@ Paid services use [PsyTok](../../../../company-and-economy/psytok.md). Included 
 - Subscription books are available during the subscription; previous selections remain on renewal. Adding or replacing a book consumes a selection allowance. Separately acquired and prepared personal materials remain in the library subject to edition rights.
 - Registered Free users can acquire and prepare materials with PsyTok when entitled and available. Check current policy for quotas, book slots, selections and podcast size.
 
+## Wishlist {#wishlist}
+
+Save books you would like to return to by selecting I want this book on a shared book card. You can add or remove wishes; guest wishes remain when you link your DETai Account. A wish is not a purchase or listening entitlement.
+
+Your wishlist lives in one pinned message in the Telegram bot, not in a separate ΨTunes screen. Besides I want this book on a shared card, you can select Add to wishlist in a notification about a requested audio language. Several languages of a work appear as flags on one line. The expandable section lets you learn about the wishlist, discuss it with ChatGPT or remove a work by number. Removing a wish does not cancel the language request. If the message is lost, use `/wishlist`. Restricted book details appear only when you have independent access.
+
+When you reach another [Shadow as a Resource](../achievements/shade-resource.md#claim-reward) level, your wishes can make the surprise awaiting you in ShadeTunes even more delightful. Previously unlocked books remain unchanged.
+
+This feature is being prepared; check availability in the app.
+
 ## Acquiring books {#work-acquisition}
 
 When you permanently acquire a book from the world collection or Shade Tunes, you gain listening access to the work in your library, not just to one selected language. This includes all eligible published standard language editions, including those released in the future. You do not need to buy the book again to switch languages. The same principle applies to catalog books received as gifts or rewards.

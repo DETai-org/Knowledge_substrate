@@ -15,9 +15,15 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 ## Tietoa saavutuksesta {#description}
 
-Kaikki tutustumisen arvoinen ei ole valossa.
+Kaikki löytämisen arvoinen ei ole valossa.
 
-Jotkin löydöt saavat tutun maailman näyttämään aivan toisenlaiselta. Jokainen uusi taso paljastaa jotakin, mikä oli aiemmin piilossa.
+Jätämme tarkoituksella joitakin tämän saavutuksen ja sen palkintojen piirteitä paljastamatta. Uuden löytäminen omin päin on itsessään arvokasta.
+
+Jos tunnet Carl Gustav Jungin analyyttista psykologiaa, tiedät luultavasti, että varjossa piilee paitsi se, mitä vältämme, myös potentiaalia, jota emme ole vielä löytäneet.
+
+Juuri tämä ajatus inspiroi meitä luomaan tämän saavutuksen.
+
+Jokaisella uudella tasolla sinulle avautuu jotakin aiemmin piilossa ollutta. Toivomme, että nämä löydöt eivät ainoastaan ilahduta sinua vaan ovat myös hyödyksi tiedon ja ymmärryksen tiellä.
 
 ## Ohjelman tila {#program-status}
 
@@ -56,6 +62,8 @@ Valmisteltujen sääntöjen mukaan taso voi nousta enintään kerran 30 päiväs
 ## Palkinto: ShadeTunes {#claim-reward}
 
 Tasot avaavat vastaavat osat ShadeTunesin luettelosta sallittujen kirjojen tarkastelua ja hankkimista varten. Kaikkia kirjoja ei anneta ilmaiseksi. PiQ vahvistaa todellisen käyttöoikeuden. Tilauksen vaihtaminen ei yksin poista saavutettua tasoa tai pysyvästi hankittuja oikeuksia. Uudet hankinnat riippuvat voimassa olevista ehdoista ja saatavuudesta.
+
+Tulevat löydöt ShadeTunesissa voivat olla henkilökohtaisempia: [toivelistalle](../psi-tunes/index.md#wishlist) tallentamasi kirjat voivat tehdä seuraavan tason yllätyksestä entistä mieluisamman. Jo avatut kirjat säilyvät ennallaan; toive ei tarkoita maksutonta hankintaa tai kuunteluoikeutta.
 
 [Tarkista edistyminen](index.md#where-to-find).
 

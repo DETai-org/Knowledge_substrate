@@ -2,7 +2,7 @@
 
 Status: draft integration contract, revision 1.
 
-Knowledge Substrate is the single editable editorial source for the public, localized content of the three PiQ achievements. The operational publisher, validation of rules and reward references, and the published SQL projection belong to Runtime / Gamification. This document defines only the Markdown-to-publication mapping, not a new runtime schema or an executable achievement rule.
+Knowledge Substrate is the single editable editorial source for the public, localized content of PiQ achievements. The operational publisher, validation of rules and reward references, and the published SQL projection belong to Runtime / Gamification. This document defines only the Markdown-to-publication mapping, not a new runtime schema or an executable achievement rule.
 
 ## Source and identity
 
@@ -33,7 +33,7 @@ The detailed how-to text, program status, troubleshooting and #claim-reward are 
 
 For Good Start, the #four-channels-actions links are human-readable documentation. Validate their URL set against the canonical active public Telegram roster in Storytelling and validate the immutable chat IDs against the installed rule before publication. Runtime action links must be derived from or checked against that roster, not a separately maintained client list. Other actions must pass the existing Runtime URL allowlist and limits. Only an explicitly anchored #code-hint block supplies a hint; do not infer a hint from arbitrary instructional paragraphs.
 
-Criterion IDs: good-start uses account-registered, piq-linked, four-channels; shade-resource uses good-start, book-completed, subscription-active, unique-shade-action, cooldown; gift-of-gifts uses gift-completed. The Runtime definition determines required criteria and progress.
+Criterion IDs: good-start uses account-registered, piq-linked, four-channels; shade-resource uses good-start, book-completed, subscription-active, unique-shade-action, cooldown; gift-of-gifts uses gift-completed; knowledge-ambassador proposes referral-arrived (must match the installed Runtime criterion before publication). The Runtime definition determines required criteria and progress.
 
 ## Publication and review
 

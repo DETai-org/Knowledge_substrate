@@ -17,7 +17,17 @@ Avaa [Telegram-botti](https://t.me/DET_psy_in_quotes_bot) ja käytä komentoa `/
 
 **Public-vierastila:** suosikit ja väliaikainen oma vesileimattu kortti, johon liittyy yritys- ja säilytysaikarajoituksia. Jakson päätyttyä voi olla mahdollista kokeilla uudestaan. tarkista ajantasaiset vierasrajoitukset toimivasta botista. Free / Plus / Pro -tasojen [päivittyvä vertailu on verkkosivulla](https://detai-x.com/fi/technology/platform/psychology-in-quotes#piq-plans).
 
-**Milloin tarvitset DETai Account -tilin:** kun haluat säilyttää luomasi aineiston vierasjakson jälkeen, saada vesileimattoman PNG-kuvan, käyttää pysyvää kokoelmaa, luoda Stories-sisältöjä tai julkaista PiQ:n kautta. Free-tason tili on maksuton; Plus/Pro tarjoavat laajennetut ominaisuudet.
+### Miksi tarvitsen DETai Account -tilin? {#why-account}
+
+DETai Account on maksuton. Sen avulla voit säilyttää aineistosi ja jatkaa työskentelyä Telegramissa ja verkkosivustolla. Voit käyttää pysyvää kokoelmaa, saada vesileimattomia sitaattikuvia, luoda Stories-sisältöjä ja julkaista aineistoa käyttöoikeuksiesi ja kiintiöidesi rajoissa. ΨTunesin perustaso sisältää myös yksityiskohtaisia tietoja saatavilla olevista kirjoista. Tämä ei automaattisesti anna kuunteluoikeutta tai avaa rajoitettuja kirjoja.
+
+**Public on vierastila.** Se on käytössä, kun nykyinen näkymä ei tunnista DETai-tiliäsi, esimerkiksi jos et ole kirjautunut sivustolle tai yhdistänyt Telegramia. Tili voi silti olla jo olemassa. **Free on PiQ:n maksuton perustaso.** Se on käytössä kirjautumisen tai Telegramin yhdistämisen jälkeen, jos tunnistetulla tilillä ei ole aktiivista Plus- tai Pro-tilausta.
+
+[Ajantasaiset tasot, ominaisuudet ja rajoitukset →](https://detai-x.com/fi/technology/platform/psychology-in-quotes#piq-plans)
+
+**Plus / Pro** laajentavat saman tuotteen ominaisuuksia eivätkä muodosta erillistä ekosysteemin jäsenyyttä. Free-taso ei edellytä maksullista tilausta.
+
+[Luo tai yhdistä DETai Account Telegramissa](https://t.me/detai_hub_bot?start=src_piq_account_entry_fi).
 
 1. Valitse PiQ:n tilin yhdistämistä koskevasta kehotteesta **”Avaa DETai Hub”**. Pelkkä siirtyminen Hubiin ei rekisteröi käyttäjää eikä yhdistä tilejä.
 2. Jos Telegram on jo yhdistetty DETai Account -tiliin, Hub näyttää nykyisen tilin. Muussa tapauksessa voit **luoda Account-tilin Hubissa** tai **yhdistää verkkosivulla aiemmin luodun tilin**.
@@ -25,10 +35,6 @@ Avaa [Telegram-botti](https://t.me/DET_psy_in_quotes_bot) ja käytä komentoa `/
 4. Palaa PiQ:hun: **seuraava tavallinen toiminto tarkistaa yhteyden automaattisesti**, minkä jälkeen soveltuvat vierastiedot voidaan siirtää pysyvään kokoelmaan. ”Tarkista yhteys” päivittää näkymän heti mutta ei ole pakollinen vaihe. Avaa sitten ”Asetukset” → ”Oma tilaukseni”: maksuton Account antaa Free-tason, ei Plus- tai Pro-tasoa.
 
 Ensimmäisellä siirtymällä Hub voi vastaanottaa **PiQ:n käyttöliittymän kielen**. Jos Hubiin on tallennettu oma kielivalinta, se on ensisijainen. Tämä ei muuta sitaatin, sen käännöksen tai Account-profiilin kieltä.
-
-**Public on vierastila.** Se on käytössä, kun nykyinen näkymä ei tunnista DETai-tiliäsi, esimerkiksi jos et ole kirjautunut sivustolle tai yhdistänyt Telegramia. Tili voi silti olla jo olemassa. **Free on PiQ:n maksuton perustaso.** Se on käytössä kirjautumisen tai Telegramin yhdistämisen jälkeen, jos tunnistetulla tilillä ei ole aktiivista Plus- tai Pro-tilausta.
-
-[Ajantasaiset tasot, ominaisuudet ja rajoitukset →](https://detai-x.com/fi/technology/platform/psychology-in-quotes#piq-plans)
 
 ### Mitä säilyy Telegramin yhdistämisen jälkeen {#guest-transfer}
 

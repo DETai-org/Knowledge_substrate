@@ -11,13 +11,7 @@ translation_of: /ru/technology/platform/psychology-in-quotes/collection-and-plan
 
 ## Guest, participant and subscriber are different states
 
-- **Public is guest mode.** It applies when the current interface does not recognize your DETai Account, for example if you are signed out on the website or have not linked Telegram. You may already have an account elsewhere. In guest mode, you can browse the catalogue and watermarked translations, keep a small guest favourites collection and try a temporary quote card — where these functions are already available in the particular bot version.
-- **Free is the basic PiQ plan at no charge.** It applies after sign-in or Telegram linking if the recognized account has no active Plus or Pro subscription. Your account keeps your collection and personal material so you can return to them.
-- **Plus / Pro:** participants with extended entitlements for this particular product. They are **the same ecosystem participants**, not a separate membership category. You do not need to upgrade from Free to belong to DETai's shared user space.
-
-**Explore first; create an Account when needed.** [Compare Free / Plus / Pro on the website](https://detai-x.com/en/technology/platform/psychology-in-quotes#piq-plans). Opening the account area or linking an account does not subscribe you to marketing or publish your private quotes without your intention.
-
-**About guest mode:** the running product displays the available guest features and their current limits, which may differ between bot versions.
+Read [Why do I need a DETai Account?](getting-started.md#why-account) for the differences between Public, Free, Plus and Pro and the benefits of a free account. The running product shows current guest features and limits. Opening the account area or linking an account does not subscribe you to marketing or publish your private quotes without your intention.
 
 ## Terms worth distinguishing {#piq-collection-terms}
 

@@ -17,7 +17,13 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 Not everything worth discovering lies in the light.
 
-Some discoveries change how you see the world you thought you knew. With each new level, you’ll uncover what once remained hidden.
+We deliberately leave some aspects of this achievement and its rewards undisclosed. There is a special value in discovering something new for yourself.
+
+If you are familiar with Carl Gustav Jung’s analytical psychology, you probably know that the shadow conceals not only what we avoid, but also potential we have yet to discover.
+
+It was this idea that inspired us to create this achievement.
+
+With every new level, something previously hidden will open up to you. We hope these discoveries will be not only enjoyable, but also valuable on your journey of discovery.
 
 ## Program status {#program-status}
 
@@ -56,6 +62,8 @@ The prepared rules permit an increase no more than once every 30 days. Verified 
 ## Reward: ShadeTunes {#claim-reward}
 
 Levels unlock access to corresponding parts of the ShadeTunes catalog, allowing you to view and acquire eligible books rather than giving all books away for free. PiQ checks actual access. A change of subscription does not by itself revoke an earned level or permanent acquired rights. New acquisitions depend on the program and current availability.
+
+Future discoveries in ShadeTunes can become more personal: books saved in your [wishlist](../psi-tunes/index.md#wishlist) can make the surprise at your next level even more delightful. Previously unlocked books remain unchanged; a wish is not a free acquisition or listening entitlement.
 
 [Check progress](index.md#where-to-find).
 

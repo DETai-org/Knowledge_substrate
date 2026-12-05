@@ -17,7 +17,13 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 Nicht alles, was es zu entdecken lohnt, liegt im Licht.
 
-Manche Entdeckungen lassen die vertraute Welt ganz anders erscheinen. Mit jeder neuen Stufe entdeckst du, was zuvor verborgen blieb.
+Wir lassen einige Besonderheiten dieses Erfolgs und seiner Belohnungen bewusst im Verborgenen. Denn es hat einen besonderen Wert, Neues selbst zu entdecken.
+
+Wenn du mit der analytischen Psychologie Carl Gustav Jungs vertraut bist, weißt du wahrscheinlich, dass sich im Schatten nicht nur das verbirgt, was wir meiden, sondern auch Potenzial, das wir erst noch entdecken müssen.
+
+Genau diese Idee hat uns zu diesem Erfolg inspiriert.
+
+Mit jeder neuen Stufe erschließt sich dir etwas, das zuvor verborgen war. Wir hoffen, dass diese Entdeckungen dir nicht nur Freude bereiten, sondern auch auf deinem Erkenntnisweg wertvoll sind.
 
 ## Programmstatus {#program-status}
 
@@ -56,6 +62,8 @@ Nach den vorbereiteten Regeln ist eine Erhöhung höchstens alle 30 Tage möglic
 ## Belohnung: ShadeTunes {#claim-reward}
 
 Die Stufen öffnen entsprechende Bereiche des ShadeTunes-Katalogs zum Ansehen und Erwerb zulässiger Bücher; sie schenken nicht den gesamten Katalog. PiQ prüft den Zugriff. Ein Tarifwechsel entzieht nicht allein eine erreichte Stufe oder dauerhaft erworbene Rechte. Neue Erwerbungen hängen von den geltenden Regeln und der Verfügbarkeit ab.
+
+Künftige Entdeckungen in ShadeTunes können persönlicher werden: Bücher auf deiner [Wunschliste](../psi-tunes/index.md#wishlist) können die Überraschung bei der nächsten Stufe noch schöner machen. Bereits freigeschaltete Bücher bleiben unverändert; ein Wunsch ist kein kostenloser Erwerb und kein Hörrecht.
 
 [Fortschritt prüfen](index.md#where-to-find).
 

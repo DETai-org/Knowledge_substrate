@@ -18,6 +18,7 @@ Psychology in Quotes (PiQ) erkennt bestätigte Handlungen und Fortschritte über
 | [Guter Start](good-start.md) | Einmalig | Account vervollständigen, PiQ verbinden und Mitgliedschaft in den offiziellen Kanälen bestätigen |
 | [Der Schatten als Ressource](shade-resource.md) | Mehrstufig | Guter Start, ein vollständig gehörtes Buch und Plus/Pro; weitere Stufen durch Aktivitäten in ΨTunes |
 | [Geschenk der Geschenke](gift-of-gifts.md) | Mehrstufig; in Vorbereitung | Bücher verschenken und die Anwendung der Rechte bestätigen lassen |
+| [Botschafter des Wissens](knowledge-ambassador.md) | Mehrstufig; in Vorbereitung | Neue Nutzer einladen und je zehn bestätigte Empfehlungen 20 PsyTok erhalten |
 
 ## Fortschritt und Belohnungen finden {#where-to-find}
 

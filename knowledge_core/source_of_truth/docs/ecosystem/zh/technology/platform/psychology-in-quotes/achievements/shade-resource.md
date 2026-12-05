@@ -15,9 +15,15 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 
 ## 关于成就 {#description}
 
-并非所有值得探寻的事物都在光亮处。
+并非所有值得探索的事物都处于光明之中。
 
-有些发现会让熟悉的世界呈现出全然不同的面貌。每升一级，你都会发现一些曾经隐藏的事物。
+我们有意保留这项成就及其奖励的某些细节，因为亲自发现新事物本身就具有独特的价值。
+
+如果您熟悉卡尔·古斯塔夫·荣格的分析心理学，或许知道，阴影中隐藏的不仅是我们所回避的事物，还有尚待发现的潜能。
+
+正是这一理念启发我们创造了这项成就。
+
+每提升一个等级，曾经隐藏的事物就会逐渐向您展现。我们希望，这些发现不仅能带给您喜悦，也能在您的求知之路上有所助益。
 
 ## 计划状态 {#program-status}
 
@@ -56,6 +62,8 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/shade-
 ## 奖励：ShadeTunes {#claim-reward}
 
 不同等级开放 ShadeTunes 目录的相应部分，可查看和购买符合条件的图书，而非免费获得全部图书。实际权限由 PiQ 确认。套餐变更本身不会撤销已获得的等级或永久购买权益。新购权益取决于当前规则及材料可用性。
+
+ShadeTunes 未来的探索可以更贴近个人兴趣：[愿望清单](../psi-tunes/index.md#wishlist)中保存的图书可以让下一级的惊喜更加贴心。已解锁的图书保持不变；保存愿望不代表免费获取或获得收听权限。
 
 [查看进度](index.md#where-to-find)。
 

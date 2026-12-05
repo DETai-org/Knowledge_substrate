@@ -17,7 +17,17 @@ translation_of: /ru/technology/platform/psychology-in-quotes/getting-started/
 
 **Public 访客模式：**提供收藏夹和限时的个人水印卡片，创建次数及保存期限受到限制。体验周期结束后，可能可以再次尝试。实际访客限额请以运行中的机器人为准。Free / Plus / Pro 的[动态比较表在网站上](https://detai-x.com/zh/technology/platform/psychology-in-quotes#piq-plans)。
 
-**何时需要 DETai Account：**如果希望超过访客期限后继续保留作品、获取无水印 PNG、使用永久收藏、制作 Stories 或通过 PiQ 发布内容，就需要账户。Free 账户免费；Plus/Pro 提供扩展功能。
+### 为什么需要 DETai Account？ {#why-account}
+
+DETai Account 免费。它帮助您保存个人内容，并在 Telegram 和网站之间继续使用。拥有账户后，您可以使用永久收藏、获取无水印语录图片、制作 Stories，并在可用权限和额度内发布内容。ΨTunes 的基础权限还包括可用图书的详细信息。这并不自动授予收听权或解锁受限图书。
+
+**Public 是访客模式。** 当前界面未识别你的 DETai Account 时会使用此模式，例如你尚未登录网站或尚未绑定 Telegram。你可能已经拥有账号。 **Free 是 PiQ 的免费基础套餐。** 登录或绑定 Telegram 后，如果识别到的账号没有有效的 Plus 或 Pro 订阅，就使用 Free。
+
+[查看网站上的最新套餐、功能与限额 →](https://detai-x.com/zh/technology/platform/psychology-in-quotes#piq-plans)
+
+**Plus / Pro** 提供同一产品的扩展功能，并非独立的生态系统会员身份。使用 Free 无需付费订阅。
+
+[在 Telegram 中创建或连接 DETai Account](https://t.me/detai_hub_bot?start=src_piq_account_entry_zh).
 
 1. 在 PiQ 的绑定账户提示中选择 **“打开 DETai Hub”**。仅打开 Hub 并不会自动注册或绑定账户。
 2. 如果 Telegram 已绑定 DETai Account，Hub 会显示现有账户；否则可选择**直接在 Hub 创建账户**，或**连接先前在网站创建的账户**。
@@ -25,10 +35,6 @@ translation_of: /ru/technology/platform/psychology-in-quotes/getting-started/
 4. 返回 PiQ：**下次正常操作会自动检查绑定状态**，符合条件的访客数据随后可能转移至永久收藏。“检查连接”可立即刷新页面，但不是必经步骤。接着打开“设置”→“我的订阅”：免费 Account 对应 Free，而不是 Plus 或 Pro。
 
 首次跳转时，Hub 可以接收 **PiQ 的界面语言**。若 Hub 已保存自己的语言偏好，则优先使用已有设置。这不会改变语录的文本语言、译文语言或 Account 的个人资料语言。
-
-**Public 是访客模式。** 当前界面未识别你的 DETai Account 时会使用此模式，例如你尚未登录网站或尚未绑定 Telegram。你可能已经拥有账号。 **Free 是 PiQ 的免费基础套餐。** 登录或绑定 Telegram 后，如果识别到的账号没有有效的 Plus 或 Pro 订阅，就使用 Free。
-
-[查看网站上的最新套餐、功能与限额 →](https://detai-x.com/zh/technology/platform/psychology-in-quotes#piq-plans)
 
 ### 绑定 Telegram 后会保留什么 {#guest-transfer}
 

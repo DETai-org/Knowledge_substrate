@@ -28,7 +28,11 @@ Selvitä tarve: sitaatit, julkaiseminen, tilauskirjat, kirjojen ostaminen tai om
 - [Tallenna ja löydä kirjanmerkki](https://docs.detai-x.com/fi/technology/platform/psychology-in-quotes/psi-tunes/listening/#bookmark)
 - [Yhdistä Telegram olemassa olevaan tiliin](https://docs.detai-x.com/fi/technology/platform/detai-account/#connect-telegram)
 - [Vaihda DETai-profiilikuva](https://docs.detai-x.com/fi/technology/platform/detai-account/#profile-photo)
+- [Miksi tarvitsen DETai Account -tilin?](https://docs.detai-x.com/fi/technology/platform/psychology-in-quotes/getting-started/#why-account)
 - [Mitä säilyy Telegramin yhdistämisen jälkeen](https://docs.detai-x.com/fi/technology/platform/psychology-in-quotes/getting-started/#guest-transfer)
+
+- [Wishlist – toivelista](https://docs.detai-x.com/fi/technology/platform/psychology-in-quotes/psi-tunes/#wishlist): Kirjojen tallentaminen, yhteys ShadeTunesiin ja Varjo voimavarana -saavutukseen; ei kuunteluoikeutta. Ominaisuutta valmistellaan.
+- [Tiedon lähettiläs](https://docs.detai-x.com/fi/technology/platform/psychology-in-quotes/achievements/knowledge-ambassador/#sharing): Henkilökohtainen linkki vain Telegramissa, tutustuminen kirjan kautta, vahvistetut suosittelut ja palkinnot.
 
 ## Ajantasaiset tiedot
 

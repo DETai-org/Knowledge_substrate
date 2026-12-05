@@ -18,6 +18,7 @@ Psychology in Quotes (PiQ) recognizes verified actions and progress through the 
 | [Good Start](good-start.md) | One-time | Complete your Account, link PiQ and confirm membership in the official channels |
 | [Shadow as a Resource](shade-resource.md) | Leveled | Earn Good Start, finish a book and have Plus/Pro; unlock further levels through ΨTunes activities |
 | [Gift of Gifts](gift-of-gifts.md) | Leveled; in preparation | Give books to other people and have their rights applied |
+| [Knowledge Ambassador](knowledge-ambassador.md) | Leveled; in preparation | Invite new users and receive 20 PsyTok for every ten confirmed referrals |
 
 ## Where to find progress and rewards {#where-to-find}
 
