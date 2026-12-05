@@ -7,10 +7,10 @@ classification:
   function: index
 descriptive:
   id: production-cycle
-  version: v6
+  version: v7
   status: active
   date_ymd: 2026-11-01
-  date_update: 2026-11-01
+  date_update: 2026-12-05
 links:
   external_links:
     - type: "MkDocs_ru"
@@ -34,6 +34,9 @@ links:
     - schema: ecosystem
       link_type: contains
       linked_document_id: detai-u-l-i-3-technical-standards-release-fixation-standard
+    - schema: ecosystem
+      link_type: contains
+      linked_document_id: detai-development-deployment-standard
 title: Производственный цикл
 ---
 
@@ -227,3 +230,4 @@ Release Fixation отвечает за момент, когда результа
 - [Work Model](work-model.md) — процесс этапов Work Model Planning и Implementation.
 - [Release Fixation Standard](release-fixation-standard.md) — стандарт фиксации версии проекта.
 - [Версионность: процесс и стандарт](../versioning.md) — правила номеров версий и пересмотра документов.
+- [Development & Deployment Standard](development-deployment-standard.md) — два маршрута поставки, окружения, артефакты и единый механизм развёртывания.
