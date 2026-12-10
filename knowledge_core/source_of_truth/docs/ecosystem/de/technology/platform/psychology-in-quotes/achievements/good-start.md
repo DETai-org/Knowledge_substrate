@@ -1,6 +1,6 @@
 ---
 title: "Guter Start"
-description: "Account vervollständigen, PiQ verbinden, Kanäle abonnieren und Buch wählen"
+description: "So erreichst du Guter Start ohne kostenpflichtiges Abo und wählst ein Hörbuch in ΨTunes"
 lang: de
 translation_of: /ru/technology/platform/psychology-in-quotes/achievements/good-start/
 ---
@@ -19,7 +19,7 @@ Guter Start würdigt deinen Einstieg in DETai. Der Erfolg ist einmalig und keine
 
 ## Programmstatus {#program-status}
 
-**Status:** Ob das Programm und die neue Belohnung verfügbar sind, zeigt die [Erfolgsansicht](index.md#where-to-find).
+**Guter Start steht allen offen.** Ein kostenpflichtiges Abo ist nicht nötig. Folge den Schritten unten und prüfe deinen Fortschritt in der [Erfolgsübersicht](index.md#where-to-find).
 
 ## DETai Account erstellen {#account-registered}
 
@@ -69,11 +69,11 @@ Kehre zur [Erfolgsansicht](index.md#where-to-find) zurück. Prüfe bei einem noc
 
 ## Belohnung {#reward-description}
 
-Ein Hörbuch deiner Wahl aus der Weltsammlung von ΨTunes.
+Als Belohnung kannst du kostenlos ein Hörbuch aus einer besonderen Auswahl in ΨTunes wählen. Das Hörbuch bleibt dauerhaft in deiner Bibliothek.
 
 ### So erhältst du die Belohnung {#claim-reward}
 
-Nimm das angebotene Wahlrecht an und öffne den Katalog. Für die Wahl stehen ab Annahme 90 Tage zur Verfügung; beachte die angezeigte Frist. Bestätige ein zulässiges Buch als Geschenk. Es bleibt dauerhaft in deiner Bibliothek, ohne PsyTok oder einen Abonnement-Buchplatz zu verbrauchen. Die Anleitung allein gewährt kein Wahlrecht.
+Sobald die Belohnung unter [Geschenke und Erfolge](https://detai-x.com/de/account/gifts) angezeigt wird, nimm sie an und öffne den ΨTunes-Katalog. Ab der Annahme hast du 90 Tage Zeit, ein Buch auszuwählen. Öffne ein Buch aus der Auswahl, wähle die Geschenkoption und bestätige. Das kostet keine PsyTok und belegt keinen Buchplatz in deinem Abo.
 
 Guter Start ist auch Voraussetzung für [die erste Stufe von Der Schatten als Ressource](shade-resource.md#first-level).
 

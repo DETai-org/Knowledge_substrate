@@ -1,6 +1,6 @@
 ---
 title: "Good Start"
-description: "Complete an account, link PiQ, join channels and choose a book"
+description: "How to earn Good Start without a paid subscription and choose an audiobook in ΨTunes"
 lang: en
 translation_of: /ru/technology/platform/psychology-in-quotes/achievements/good-start/
 ---
@@ -19,7 +19,7 @@ Good Start recognizes your introduction to DETai and its possibilities. It is a 
 
 ## Program status {#program-status}
 
-**Status:** availability of the program and the new reward depends on activation. Check the [achievement interface](index.md#where-to-find).
+**Good Start is open to everyone.** You don’t need a paid subscription. Complete the steps below and check your progress in [Achievements](index.md#where-to-find).
 
 ## Create a DETai Account {#account-registered}
 
@@ -69,11 +69,11 @@ Return to the [achievement interface](index.md#where-to-find). If a criterion is
 
 ## Reward {#reward-description}
 
-An audiobook of your choice from the ΨTunes world collection.
+As your reward, you can choose one free audiobook from a special ΨTunes selection and keep it in your library permanently.
 
 ### How to claim the reward {#claim-reward}
 
-If offered a book-choice right, accept it and open the ΨTunes catalog. You have 90 days from acceptance to choose; check the displayed deadline. Confirm the gift selection for an eligible book. The selected book is added to your library permanently without spending PsyTok or a subscription book slot. This guide does not grant a right that is not shown in your account.
+When the reward appears in [Gifts and achievements](https://detai-x.com/en/account/gifts), accept it and open the ΨTunes catalog. You have 90 days from acceptance to choose a book. On a book page in the selection, choose the gift option and confirm. You won’t spend PsyTok or use a book slot in your subscription.
 
 Good Start is also a prerequisite for [the first Shadow as a Resource level](shade-resource.md#first-level).
 
