@@ -1,6 +1,6 @@
 ---
 title: "Hyvä alku"
-description: "Tilin täydentäminen, PiQ:n yhdistäminen, kanavat ja kirjavalinta"
+description: "Näin saat Hyvä alku -saavutuksen ilman maksullista tilausta ja valitset äänikirjan ΨTunesissa"
 lang: fi
 translation_of: /ru/technology/platform/psychology-in-quotes/achievements/good-start/
 ---
@@ -15,11 +15,11 @@ Jokainen matka alkaa ensimmäisestä askeleesta.
 
 ## Tietoa saavutuksesta {#description}
 
-Hyvä alku tunnistaa tutustumisesi DETaihin. Saavutus on kertaluonteinen eikä tilaustaso.
+Hyvä alku juhlistaa tutustumistasi DETai-ekosysteemiin. Saavutus on kertaluonteinen eikä tilaustaso.
 
 ## Ohjelman tila {#program-status}
 
-**Tila:** tarkista ohjelman ja uuden palkinnon saatavuus [saavutusnäkymästä](index.md#where-to-find).
+**Hyvä alku on avoin kaikille.** Maksullista tilausta ei tarvita. Noudata alla olevia ohjeita ja tarkista edistymisesi [saavutusnäkymässä](index.md#where-to-find).
 
 ## Luo DETai Account {#account-registered}
 
@@ -69,14 +69,14 @@ Palaa [saavutusnäkymään](index.md#where-to-find). Tarkista, että käytit sam
 
 ## Palkinto {#reward-description}
 
-Vapaavalintainen äänikirja ΨTunesin maailmankokoelmasta.
+Palkinnoksi voit valita maksutta yhden äänikirjan ΨTunesin erikoisvalikoimasta. Kirja jää pysyvästi kirjastoosi.
 
 ### Näin lunastat palkinnon {#claim-reward}
 
-Jos valintaoikeus on tarjolla, hyväksy se ja avaa luettelo. Valinta-aika on 90 päivää hyväksymisestä; tarkista näytetty määräaika. Vahvista sallitun kirjan saaminen lahjaksi. Kirja jää pysyvästi kirjastoosi kuluttamatta PsyTokeja tai tilauksen kirjapaikkaa. Ohje itsessään ei myönnä valintaoikeutta.
+Kun palkinto näkyy [Lahjat ja saavutukset -osiossa](https://detai-x.com/fi/account/gifts), hyväksy se ja avaa ΨTunesin luettelo. Sinulla on hyväksymisestä 90 päivää aikaa valita kirja. Avaa valikoimaan kuuluvan kirjan sivu, valitse kirjan ottaminen lahjaksi ja vahvista valinta. Valinta ei kuluta PsyTokeja eikä vie tilaukseesi kuuluvaa kirjapaikkaa.
 
 Hyvä alku on myös [Varjo voimavarana -saavutuksen ensimmäisen tason](shade-resource.md#first-level) ehto.
 
 ## Onnittelut saavutuksesta {#congratulations}
 
-Olet ottanut ensimmäisen askeleesi DETain maailmaan. Olkoon se merkityksellisen löytöretken alku.
+Olet ottanut ensimmäisen askeleesi DETai-ekosysteemiin. Olkoon se merkityksellisen löytöretken alku.

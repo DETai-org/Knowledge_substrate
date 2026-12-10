@@ -1,6 +1,6 @@
 ---
 title: "良好开端"
-description: "完善账号、关联 PiQ、加入频道并选择图书"
+description: "无需付费订阅即可获得「良好开端」成就，并在 ΨTunes 选择一本有声书"
 lang: zh
 translation_of: /ru/technology/platform/psychology-in-quotes/achievements/good-start/
 ---
@@ -19,7 +19,7 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/good-s
 
 ## 计划状态 {#program-status}
 
-**状态：** 请在[成就界面](index.md#where-to-find)查看计划及新奖励是否可用。
+**所有参与者都可以获得「良好开端」成就，无需付费订阅。** 完成下方步骤后，可在[成就界面](index.md#where-to-find)查看进度。
 
 ## 创建 DETai Account {#account-registered}
 
@@ -69,11 +69,11 @@ DETai Account 是多个产品共用的账号。已有账号请直接登录，不
 
 ## 奖励 {#reward-description}
 
-从 ΨTunes 世界图书收藏中自选一本有声书。
+作为奖励，你可以从 ΨTunes 的精选书单中免费选择一本有声书，并将它永久加入自己的书库。
 
 ### 如何领取奖励 {#claim-reward}
 
-如账号中已提供选书权，请接受并打开目录。选择期限自接受起为 90 天，以界面显示的截止日期为准。确认领取符合条件的图书后，该书将永久加入书库，不消耗 PsyTok 或订阅选书名额。指南本身不会授予选书权。
+奖励出现在[礼物与成就](https://detai-x.com/zh/account/gifts)后，请先接受奖励，再打开 ΨTunes 目录。自接受之日起，你有 90 天选择一本书。在精选书单中打开一本书的详情页，选择作为礼物领取并确认。领取不消耗 PsyTok，也不占用订阅的选书名额。
 
 “良好开端”也是[阴影即资源第一级](shade-resource.md#first-level)的条件之一。
 
