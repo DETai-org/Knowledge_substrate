@@ -11,14 +11,14 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/
 
 Psychology in Quotes (PiQ) recognizes verified actions and progress through the shared DETai Account achievement system. Achievements are not assessments of personality, mental health or professional qualifications.
 
-**Status:** these guides describe prepared programs. Check the live interface for availability; documentation does not mean a program or reward is active.
+**Status:** the table shows which programs are available. Check your progress and rewards in the product.
 
 | Achievement | Type | What to do |
 | --- | --- | --- |
 | [Good Start](good-start.md) | One-time | Complete your Account, link PiQ and confirm membership in the official channels |
 | [Shadow as a Resource](shade-resource.md) | Leveled | Earn Good Start, finish a book and have Plus/Pro; unlock further levels through ΨTunes activities |
 | [Gift of Gifts](gift-of-gifts.md) | Leveled; in preparation | Give books to other people and have their rights applied |
-| [Knowledge Ambassador](knowledge-ambassador.md) | Leveled; in preparation | Invite new users and receive 20 PsyTok for every ten confirmed referrals |
+| [Knowledge Ambassador](knowledge-ambassador.md) | Leveled; active | Every 10 confirmed referrals of new users earn the next level. From level II onward, each new level earns 20 non-expiring PsyTok. |
 
 ## Where to find progress and rewards {#where-to-find}
 

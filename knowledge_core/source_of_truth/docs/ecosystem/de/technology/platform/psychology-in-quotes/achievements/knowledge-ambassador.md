@@ -19,7 +19,7 @@ Eine neue Idee kann der Anfang einer Entdeckungsreise sein. Botschafter des Wiss
 
 ## Programmstatus {#program-status}
 
-In Vorbereitung. Teilnahme und Belohnungen sind erst nach Aktivierung verfügbar. Prüfen Sie den Status in der Erfolgsübersicht.
+**Das Programm ist aktiv.** Öffnen Sie die Karte „Botschafter des Wissens“ unter [Geschenke und Erfolge](https://detai-x.com/de/account/gifts), um Ihre Stufe und Ihren Fortschritt zu sehen. Ein kostenpflichtiges Abonnement ist nicht nötig; für Belohnungen benötigen Sie einen verknüpften DETai Account.
 
 ## Teilnahme beginnen {#first-level}
 

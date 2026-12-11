@@ -11,14 +11,14 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/
 
 Psychology in Quotes (PiQ) tunnistaa vahvistetut teot ja edistymisen DETai Accountin yhteisessä saavutusjärjestelmässä. Saavutukset eivät arvioi persoonallisuutta, mielenterveyttä tai ammatillista pätevyyttä.
 
-**Tila:** oppaat kuvaavat valmisteltuja ohjelmia. Tarkista sovelluksesta, onko saavutus tai palkinto käytössä.
+**Tila:** taulukosta näet, mitkä ohjelmat ovat käytössä. Tarkista edistymisesi ja palkintosi sovelluksesta.
 
 | Saavutus | Tyyppi | Tavoite |
 | --- | --- | --- |
 | [Hyvä alku](good-start.md) | Kertaluonteinen | Täydennä tili, yhdistä PiQ ja vahvista virallisten kanavien jäsenyys |
 | [Varjo voimavarana](shade-resource.md) | Monitasoinen | Hyvä alku, kokonaan kuunneltu kirja ja Plus/Pro; seuraavat tasot ΨTunesin toimilla |
 | [Lahjojen lahja](gift-of-gifts.md) | Monitasoinen; valmistelussa | Anna kirjoja muille ja odota käyttöoikeuksien vahvistamista |
-| [Tiedon lähettiläs](knowledge-ambassador.md) | Monitasoinen; valmistelussa | Kutsu uusia käyttäjiä ja saa 20 PsyTokia jokaista kymmentä vahvistettua suosittelua kohti |
+| [Tiedon lähettiläs](knowledge-ambassador.md) | Monitasoinen; käytössä | Jokaista 10 vahvistettua uuden käyttäjän kutsua kohti nouset yhden tason. Tasolta II alkaen saat jokaisesta uudesta tasosta 20 PsyTokia, jotka eivät vanhene. |
 
 ## Edistyminen ja palkinnot {#where-to-find}
 

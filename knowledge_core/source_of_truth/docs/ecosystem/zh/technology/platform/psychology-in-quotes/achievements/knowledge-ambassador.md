@@ -19,7 +19,7 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/knowle
 
 ## 计划状态 {#program-status}
 
-准备中。计划启用后方可参与并获得奖励，请查看成就界面中的状态。
+**计划已启用。** 在[礼物与成就](https://detai-x.com/zh/account/gifts)中打开「知识大使」卡片，即可查看等级和进度。参与无需付费订阅；领取奖励需要关联 DETai Account。
 
 ## 开始参与 {#first-level}
 

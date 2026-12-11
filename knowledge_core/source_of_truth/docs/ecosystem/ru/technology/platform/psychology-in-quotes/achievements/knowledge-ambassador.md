@@ -12,11 +12,11 @@ classification:
   audiences: [public, product, support, agents]
 descriptive:
   id: piq-achievements-knowledge-ambassador
-  version: v1
-  status: draft
-  date_ymd: 2026-12-03
+  version: v2
+  status: active
+  date_ymd: 2026-12-11
 governance:
-  canonicality: working
+  canonicality: reference
   visibility: public
   owner_role: product-owner
   approver_role: product-owner
@@ -54,7 +54,7 @@ achievement_content:
 
 ## Статус программы {#program-status}
 
-Готовится. Участие и награды доступны только после включения программы. Проверяйте статус в интерфейсе достижений.
+**Программа активна.** Откройте карточку «Амбассадор знаний» в [«Подарках и достижениях»](https://detai-x.com/ru/account/gifts), чтобы увидеть свой уровень и прогресс. Платная подписка не нужна; для получения наград нужен связанный DETai Account.
 
 ## Начало участия {#first-level}
 
