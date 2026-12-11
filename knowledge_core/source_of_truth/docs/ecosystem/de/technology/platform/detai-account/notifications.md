@@ -37,4 +37,4 @@ Diese Meldungen erklären Ausfälle und Einschränkungen und informieren, wenn d
 
 Wenn ein Bot eigene Absendereinstellungen hat, prüfe auch diese: Absender und Thema sind unterschiedliche Einstellungen. Welche Optionen zur Verfügung stehen, kann je nach Bot variieren. Maßgeblich sind die Optionen, die Hub tatsächlich anzeigt.
 
-[Abschnitt 10 der DETai-Datenschutzerklärung](https://detai-x.com/de/legal/privacy)
+[Abschnitt 10 der DETai-Datenschutzerklärung](https://detai-x.com/de/legal/privacy#10-telegram-einladungen-linkmessung-und-benachrichtigungen)

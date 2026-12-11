@@ -37,4 +37,4 @@ Open [DETai Hub](https://t.me/detai_hub_bot?start=notifications) and go to Notif
 
 If a bot has separate sender settings, check those as well: choosing a sender and choosing a topic are different things. Available actions may vary by bot; use the controls you actually see in Hub.
 
-[Section 10 of the DETai Privacy Policy](https://detai-x.com/en/legal/privacy)
+[Section 10 of the DETai Privacy Policy](https://detai-x.com/en/legal/privacy#10-telegram-invitations-link-measurements-and-notifications)

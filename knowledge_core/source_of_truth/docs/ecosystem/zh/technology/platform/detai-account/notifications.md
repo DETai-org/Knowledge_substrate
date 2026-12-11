@@ -37,4 +37,4 @@ description: "选择 DETai 新闻主题、区分通知类型，并在 DETai Hub 
 
 如果某个机器人已提供单独的发送方设置，也请查看该设置：选择发送方与选择主题是两回事。不同机器人提供的操作可能有所不同，请以 Hub 实际显示的选项为准。
 
-[《DETai 隐私政策》第 10 节](https://detai-x.com/zh/legal/privacy)
+[《DETai 隐私政策》第 10 节](https://detai-x.com/zh/legal/privacy#10-telegram)

@@ -37,4 +37,4 @@ Avaa [DETai Hub](https://t.me/detai_hub_bot?start=notifications) ja siirry kohta
 
 Jos botilla on omat lähettäjäasetukset, tarkista myös ne: lähettäjä ja aihe valitaan erikseen. Toiminnot voivat vaihdella boteittain. Käytä Hubissa näkyviä asetuksia.
 
-[DETai-tietosuojakäytännön kohta 10](https://detai-x.com/fi/legal/privacy)
+[DETai-tietosuojakäytännön kohta 10](https://detai-x.com/fi/legal/privacy#10-telegram-kutsut-linkkiseuranta-ja-ilmoitukset)
