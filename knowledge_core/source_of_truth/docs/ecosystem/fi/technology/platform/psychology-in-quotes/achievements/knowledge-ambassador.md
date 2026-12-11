@@ -19,7 +19,7 @@ Uusi ajatus voi aloittaa löytöretken. Tiedon lähettiläs auttaa muita löytä
 
 ## Ohjelman tila {#program-status}
 
-Valmistelussa. Osallistuminen ja palkinnot ovat käytettävissä vasta ohjelman aktivoinnin jälkeen. Tarkista tila saavutusten näkymästä.
+**Ohjelma on käytössä.** Avaa Tiedon lähettiläs -kortti [Lahjat ja saavutukset -osiossa](https://detai-x.com/fi/account/gifts) ja katso tasosi ja edistymisesi. Maksullista tilausta ei tarvita, mutta palkintojen saaminen edellyttää yhdistettyä DETai Accountia.
 
 ## Osallistumisen aloittaminen {#first-level}
 

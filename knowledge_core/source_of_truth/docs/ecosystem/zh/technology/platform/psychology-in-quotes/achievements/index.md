@@ -18,7 +18,7 @@ Psychology in Quotes（PiQ）通过 DETai Account 的统一成就系统记录经
 | [良好开端](good-start.md) | 一次性 | 完善账号、关联 PiQ 并确认官方频道成员身份 |
 | [阴影即资源](shade-resource.md) | 多等级 | 获得良好开端、完整收听一本书并拥有 Plus/Pro；之后通过 ΨTunes 活动升级 |
 | [礼物中的礼物](gift-of-gifts.md) | 多等级；准备中 | 向他人赠书，等待接收者的权益生效 |
-| [知识大使](knowledge-ambassador.md) | 多等级；准备中 | 邀请新用户，每十次确认推荐获得 20 个 PsyTok |
+| [知识大使](knowledge-ambassador.md) | 多等级；已启用 | 每 10 次经确认的有效新用户邀请提升一级；从第二级起，每次升级可获得 20 个无有效期限制的 PsyTok。 |
 
 ## 查看进度与奖励 {#where-to-find}
 

@@ -19,7 +19,7 @@ Encountering a new idea can be the beginning of a journey of discovery. A Knowle
 
 ## Program status {#program-status}
 
-In preparation. Participation and rewards become available only when the program is enabled. Check its status in the achievements interface.
+**The program is active.** Open the Knowledge Ambassador card in [Gifts and achievements](https://detai-x.com/en/account/gifts) to see your level and progress. No paid subscription is needed; you need a linked DETai Account to receive rewards.
 
 ## Getting started {#first-level}
 
