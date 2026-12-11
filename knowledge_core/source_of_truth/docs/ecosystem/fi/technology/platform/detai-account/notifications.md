@@ -9,7 +9,7 @@ description: "Valitse DETain uutisaiheet, tutustu ilmoitustyyppeihin ja hallitse
 
 [← DETai Account](index.md)
 
-**DETai Notifications** kokoaa ekosysteemin ilmoitusasetukset yhteen. DETai-tilillä voit valita, mistä haluat kuulla. Yleiset asetukset koskevat uutisia, ja lähettäjäkohtaisilla asetuksilla voit valita, miltä boteilta saat päivityksiä, jos nämä asetukset ovat käytettävissä.
+**DETai Notifications** kokoaa ekosysteemin ilmoitusasetukset yhteen. DETai-tilillä voit valita, mistä haluat kuulla. Yleiset asetukset ja aiheasetukset koskevat ilmoitusten sisältöä; DETai valitsee toimituskanavan.
 
 ## Uutisaiheet {#notification-topics}
 
@@ -35,6 +35,6 @@ Näistä ilmoituksista saat tietoa palvelukatkoksista, häiriöistä ja palvelun
 
 Avaa [DETai Hub](https://t.me/detai_hub_bot?start=notifications) ja siirry kohtaan Ilmoitukset. Hallitse tilin asetuksia Telegram-tilillä, jonka olet [yhdistänyt DETai-tiliisi](index.md#connect-telegram). Yleinen asetus määrittää, saatko uutisia. Aiheasetuksilla valitset, mitä uutisia saat. Yksittäisen aiheen valinta ei kytke uutisia päälle, jos yleinen asetus on pois päältä.
 
-Jos botilla on omat lähettäjäasetukset, tarkista myös ne: lähettäjä ja aihe valitaan erikseen. Toiminnot voivat vaihdella boteittain. Käytä Hubissa näkyviä asetuksia.
+Kun lähetyksessä käytetään useita botteja, DETai valitsee kullekin vastaanottajalle yhden käytettävissä olevan kanavan. Yleinen tilauksen peruutus ja poistetut aiheet koskevat kaikkia kanavia. Siirryttäessä yhteiseen keskukseen aiemmat peruutukset pysyvät voimassa, kunnes teet uuden nimenomaisen valinnan. Käyttöliittymä voi poiketa tästä ennen päivitystä.
 
 [DETai-tietosuojakäytännön kohta 10](https://detai-x.com/fi/legal/privacy#10-telegram-kutsut-linkkiseuranta-ja-ilmoitukset)
