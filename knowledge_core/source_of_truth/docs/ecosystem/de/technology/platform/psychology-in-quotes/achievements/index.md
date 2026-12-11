@@ -11,7 +11,7 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/
 
 Psychology in Quotes (PiQ) erkennt bestätigte Handlungen und Fortschritte über das gemeinsame Erfolgssystem des DETai Accounts an. Erfolge sind keine Bewertung der Persönlichkeit, psychischen Gesundheit oder beruflichen Qualifikation.
 
-**Status:** Diese Anleitungen beschreiben vorbereitete Programme. Ob ein Erfolg oder eine Belohnung verfügbar ist, zeigt die aktuelle Anwendung.
+**Status:** Die Tabelle zeigt, welche Programme verfügbar sind. Der persönliche Fortschritt und die Belohnungen stehen in der Anwendung.
 
 | Erfolg | Typ | Ziel |
 | --- | --- | --- |

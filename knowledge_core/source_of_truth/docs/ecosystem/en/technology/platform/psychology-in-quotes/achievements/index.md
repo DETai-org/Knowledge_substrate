@@ -11,7 +11,7 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/
 
 Psychology in Quotes (PiQ) recognizes verified actions and progress through the shared DETai Account achievement system. Achievements are not assessments of personality, mental health or professional qualifications.
 
-**Status:** these guides describe prepared programs. Check the live interface for availability; documentation does not mean a program or reward is active.
+**Status:** the table shows which programs are available. Check your progress and rewards in the product.
 
 | Achievement | Type | What to do |
 | --- | --- | --- |

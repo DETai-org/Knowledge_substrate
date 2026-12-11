@@ -11,7 +11,7 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/
 
 Psychology in Quotes (PiQ) tunnistaa vahvistetut teot ja edistymisen DETai Accountin yhteisessä saavutusjärjestelmässä. Saavutukset eivät arvioi persoonallisuutta, mielenterveyttä tai ammatillista pätevyyttä.
 
-**Tila:** oppaat kuvaavat valmisteltuja ohjelmia. Tarkista sovelluksesta, onko saavutus tai palkinto käytössä.
+**Tila:** taulukosta näet, mitkä ohjelmat ovat käytössä. Tarkista edistymisesi ja palkintosi sovelluksesta.
 
 | Saavutus | Tyyppi | Tavoite |
 | --- | --- | --- |

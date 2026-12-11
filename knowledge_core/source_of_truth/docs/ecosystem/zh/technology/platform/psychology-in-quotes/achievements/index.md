@@ -11,7 +11,7 @@ translation_of: /ru/technology/platform/psychology-in-quotes/achievements/
 
 Psychology in Quotes（PiQ）通过 DETai Account 的统一成就系统记录经确认的操作与进度。成就并非对人格、心理健康或专业资质的评价。
 
-**状态：** 以下指南介绍已准备的计划。请在实际界面查看成就及奖励是否已启用。
+**状态：** 下表标明哪些计划已启用。请在产品界面查看自己的进度和奖励。
 
 | 成就 | 类型 | 目标 |
 | --- | --- | --- |
