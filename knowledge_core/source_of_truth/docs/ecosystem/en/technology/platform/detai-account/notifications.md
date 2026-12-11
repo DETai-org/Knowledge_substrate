@@ -9,7 +9,7 @@ description: "Choose DETai news topics, understand notification types, and manag
 
 [← DETai Account](index.md)
 
-**DETai Notifications** brings the ecosystem’s notification preferences together. With a DETai Account, you can choose what you want to hear about. Your general preferences apply to news; sender settings, where available, let you refine which bots send you updates.
+**DETai Notifications** brings the ecosystem’s notification preferences together. With a DETai Account, you can choose what you want to hear about. Your overall and topic preferences concern the content of notifications; DETai selects the delivery channel.
 
 ## News topics {#notification-topics}
 
@@ -35,6 +35,6 @@ These messages explain why a service is unavailable or disrupted and tell you wh
 
 Open [DETai Hub](https://t.me/detai_hub_bot?start=notifications) and go to Notifications. To manage Account preferences, use the Telegram account [linked to your DETai Account](index.md#connect-telegram). Your overall preference determines whether you receive news; topics let you choose which news. Turning on a topic does not turn on news if your overall preference is off.
 
-If a bot has separate sender settings, check those as well: choosing a sender and choosing a topic are different things. Available actions may vary by bot; use the controls you actually see in Hub.
+When a broadcast uses multiple bots, DETai selects one available channel for each recipient. Overall opt-outs and disabled topics apply regardless of the channel. During the transition to the unified center, previously saved opt-outs remain effective until you explicitly make a new choice. The interface may differ before the update.
 
 [Section 10 of the DETai Privacy Policy](https://detai-x.com/en/legal/privacy#10-telegram-invitations-link-measurements-and-notifications)

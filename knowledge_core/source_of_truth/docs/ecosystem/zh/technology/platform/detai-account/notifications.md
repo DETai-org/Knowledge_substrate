@@ -9,7 +9,7 @@ description: "选择 DETai 新闻主题、区分通知类型，并在 DETai Hub 
 
 [← DETai Account](index.md)
 
-**DETai Notifications** 集中管理生态系统的通知偏好。使用 DETai Account 可以选择想接收哪些信息。通用设置适用于新闻类通知；如果某个机器人提供单独设置，还可以选择是否接收它发来的更新。
+**DETai Notifications** 集中管理生态系统的通知偏好。使用 DETai Account 可以选择想接收哪些信息。总设置和主题偏好决定通知内容；DETai 负责选择发送渠道。
 
 ## 新闻主题 {#notification-topics}
 
@@ -35,6 +35,6 @@ description: "选择 DETai 新闻主题、区分通知类型，并在 DETai Hub 
 
 打开 [DETai Hub](https://t.me/detai_hub_bot?start=notifications)，进入「通知」。如需管理账户偏好，请使用已[绑定至 DETai Account](index.md#connect-telegram) 的 Telegram 账号。总开关决定是否接收新闻；主题设置决定接收哪些新闻。总开关关闭时，单独开启某个主题不会启用新闻通知。
 
-如果某个机器人已提供单独的发送方设置，也请查看该设置：选择发送方与选择主题是两回事。不同机器人提供的操作可能有所不同，请以 Hub 实际显示的选项为准。
+通过多个机器人发送同一批通知时，DETai 为每位接收者选择一个可用渠道。总体退订和已关闭的主题适用于所有渠道。在过渡至统一通知中心期间，之前保存的退订设置继续生效，直至您明确作出新的选择。更新前的界面可能有所不同。
 
 [《DETai 隐私政策》第 10 节](https://detai-x.com/zh/legal/privacy#10-telegram)

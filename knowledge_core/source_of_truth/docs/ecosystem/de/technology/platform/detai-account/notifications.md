@@ -9,7 +9,7 @@ description: "DETai-Nachrichtenthemen auswählen, Meldungsarten unterscheiden un
 
 [← DETai Account](index.md)
 
-**DETai Notifications** bündelt die Benachrichtigungseinstellungen des Ökosystems. Mit einem DETai Account kannst du auswählen, worüber du informiert werden möchtest. Allgemeine Einstellungen gelten für Neuigkeiten. Wo Absendereinstellungen verfügbar sind, kannst du zusätzlich festlegen, von welchen Bots du Updates erhältst.
+**DETai Notifications** bündelt die Benachrichtigungseinstellungen des Ökosystems. Mit einem DETai Account kannst du auswählen, worüber du informiert werden möchtest. Allgemeine Einstellungen und Themen betreffen den Inhalt der Benachrichtigungen; DETai wählt den Zustellkanal.
 
 ## Nachrichtenthemen {#notification-topics}
 
@@ -35,6 +35,6 @@ Diese Meldungen erklären Ausfälle und Einschränkungen und informieren, wenn d
 
 Öffne [DETai Hub](https://t.me/detai_hub_bot?start=notifications) und wähle Benachrichtigungen. Nutze das Telegram-Konto, das du [mit deinem DETai Account verbunden hast](index.md#connect-telegram). Deine allgemeine Einstellung bestimmt, ob du Neuigkeiten erhältst; mit den Themen legst du fest, welche. Ein aktiviertes Thema schaltet Neuigkeiten nicht ein, wenn sie allgemein abbestellt sind.
 
-Wenn ein Bot eigene Absendereinstellungen hat, prüfe auch diese: Absender und Thema sind unterschiedliche Einstellungen. Welche Optionen zur Verfügung stehen, kann je nach Bot variieren. Maßgeblich sind die Optionen, die Hub tatsächlich anzeigt.
+Bei einer Aussendung über mehrere Bots wählt DETai für jeden Empfänger einen verfügbaren Kanal. Allgemeine Abmeldungen und deaktivierte Themen gelten unabhängig vom Kanal. Beim Übergang zur einheitlichen Zentrale bleiben frühere Abmeldungen bis zu einer ausdrücklich neuen Auswahl wirksam. Vor der Aktualisierung kann die Oberfläche abweichen.
 
 [Abschnitt 10 der DETai-Datenschutzerklärung](https://detai-x.com/de/legal/privacy#10-telegram-einladungen-linkmessung-und-benachrichtigungen)
