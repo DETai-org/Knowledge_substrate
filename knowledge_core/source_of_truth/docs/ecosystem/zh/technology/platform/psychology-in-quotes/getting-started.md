@@ -23,6 +23,9 @@ DETai Account 免费。它帮助您保存个人内容，并在 Telegram 和网�
 
 **Public 是访客模式。** 当前界面未识别你的 DETai Account 时会使用此模式，例如你尚未登录网站或尚未绑定 Telegram。你可能已经拥有账号。 **Free 是 PiQ 的免费基础套餐。** 登录或绑定 Telegram 后，如果识别到的账号没有有效的 Plus 或 Pro 订阅，就使用 Free。
 
+!!! example "Public 与 Free：功能对比"
+    访客现在可以使用哪些功能？免费的 DETai Account 又能开启哪些功能？ [在网站上查看 Public 与 Free 的功能对比 →](https://detai-x.com/zh/technology/platform/psychology-in-quotes#piq-access).
+
 [查看网站上的最新套餐、功能与限额 →](https://detai-x.com/zh/technology/platform/psychology-in-quotes#piq-plans)
 
 **Plus / Pro** 提供同一产品的扩展功能，并非独立的生态系统会员身份。使用 Free 无需付费订阅。
