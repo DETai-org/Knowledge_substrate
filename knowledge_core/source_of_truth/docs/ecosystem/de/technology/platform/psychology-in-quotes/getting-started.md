@@ -23,6 +23,9 @@ Ein DETai Account ist kostenlos. Damit können Sie Ihre Materialien aufbewahren 
 
 **Public ist der Gastmodus.** Er gilt, wenn die aktuelle Oberfläche deinen DETai Account nicht erkennt, etwa weil du auf der Website nicht angemeldet bist oder Telegram noch nicht verbunden hast. Ein Konto kann bereits bestehen. **Free ist der kostenlose Basistarif von PiQ.** Er gilt nach der Anmeldung oder Telegram-Verknüpfung, wenn für das erkannte Konto kein aktives Plus- oder Pro-Abo besteht.
 
+!!! example "Public und Free: Funktionen im Vergleich"
+    Welche Funktionen stehen Gästen bereits zur Verfügung und welche eröffnet ein kostenloser DETai Account? [Public und Free auf der Website vergleichen →](https://detai-x.com/de/technology/platform/psychology-in-quotes#piq-access).
+
 [Aktuelle Tarife, Funktionen und Limits →](https://detai-x.com/de/technology/platform/psychology-in-quotes#piq-plans)
 
 **Plus / Pro** erweitern die Funktionen desselben Produkts; sie sind keine separate Mitgliedschaft im Ökosystem. Für Free ist kein kostenpflichtiges Abonnement erforderlich.

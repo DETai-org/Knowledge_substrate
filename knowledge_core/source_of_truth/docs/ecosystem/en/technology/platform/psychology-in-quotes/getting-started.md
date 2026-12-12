@@ -23,6 +23,9 @@ A DETai Account is free. It helps you keep your materials and continue working w
 
 **Public is guest mode.** It applies when the current interface does not recognize your DETai Account, for example if you are signed out on the website or have not linked Telegram. You may already have an account elsewhere. **Free is the basic PiQ plan at no charge.** It applies after sign-in or Telegram linking if the recognized account has no active Plus or Pro subscription.
 
+!!! example "Public and Free: compare features"
+    What can you do as a guest today, and what becomes available with a free DETai Account? [Compare Public and Free features on the website →](https://detai-x.com/en/technology/platform/psychology-in-quotes#piq-access).
+
 [Current plans, features and limits on the website →](https://detai-x.com/en/technology/platform/psychology-in-quotes#piq-plans)
 
 **Plus / Pro** extend the capabilities of the same product; they are not a separate ecosystem membership. No paid subscription is required to use Free.

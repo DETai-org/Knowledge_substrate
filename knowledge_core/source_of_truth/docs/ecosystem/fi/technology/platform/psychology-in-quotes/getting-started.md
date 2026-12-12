@@ -23,6 +23,9 @@ DETai Account on maksuton. Sen avulla voit säilyttää aineistosi ja jatkaa ty�
 
 **Public on vierastila.** Se on käytössä, kun nykyinen näkymä ei tunnista DETai-tiliäsi, esimerkiksi jos et ole kirjautunut sivustolle tai yhdistänyt Telegramia. Tili voi silti olla jo olemassa. **Free on PiQ:n maksuton perustaso.** Se on käytössä kirjautumisen tai Telegramin yhdistämisen jälkeen, jos tunnistetulla tilillä ei ole aktiivista Plus- tai Pro-tilausta.
 
+!!! example "Public ja Free: ominaisuuksien vertailu"
+    Mitä voit tehdä jo vieraana ja mitä maksuton DETai Account mahdollistaa? [Vertaa Public- ja Free-tasojen ominaisuuksia verkkosivustolla →](https://detai-x.com/fi/technology/platform/psychology-in-quotes#piq-access).
+
 [Ajantasaiset tasot, ominaisuudet ja rajoitukset →](https://detai-x.com/fi/technology/platform/psychology-in-quotes#piq-plans)
 
 **Plus / Pro** laajentavat saman tuotteen ominaisuuksia eivätkä muodosta erillistä ekosysteemin jäsenyyttä. Free-taso ei edellytä maksullista tilausta.
