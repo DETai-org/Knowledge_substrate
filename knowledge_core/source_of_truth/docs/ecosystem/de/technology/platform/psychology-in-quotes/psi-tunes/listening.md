@@ -40,3 +40,5 @@ Während des Hörens versucht das Gerät, einen begrenzten Vorrat der nächsten 
 Eine Störung des **Audiodienstes** bedeutet nicht unbedingt, dass das Gerät offline ist. Ein Hinweis auf **Play** kann eine vom Browser geforderte Nutzeraktion sein. Ein abgelaufenes Hörrecht ist ein anderer Zustand; Hörposition und Lesezeichen bleiben der Fassung zugeordnet.
 
 [Import](import.md) · [Podcasts](podcasts.md)
+
+[Warum ΨTunes Audio vorbereitet und warum sich ein Download lohnt](audio-availability.md).

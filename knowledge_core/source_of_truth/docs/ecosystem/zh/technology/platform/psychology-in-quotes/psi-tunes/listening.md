@@ -40,3 +40,5 @@ translation_of: /ru/technology/platform/psychology-in-quotes/psi-tunes/listening
 **音频服务**暂时不可用并不代表设备没有互联网。要求点击 **Play** 可能是浏览器对用户操作的限制。访问期限结束属于另一种状态；书签和进度仍与相应版本关联。可采取的操作以实际产品界面为准。
 
 [导入](import.md) · [播客](podcasts.md)
+
+[了解 ΨTunes 为什么准备音频以及为何下载图书](audio-availability.md)。
