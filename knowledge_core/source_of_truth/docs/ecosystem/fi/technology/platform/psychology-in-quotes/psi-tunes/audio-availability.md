@@ -8,26 +8,31 @@ translation_of: /ru/technology/platform/psychology-in-quotes/psi-tunes/audio-ava
 
 [← Kuuntelu ja kirjanmerkit](listening.md)
 
-Tavoitteena on jatkaa aloitettua kuuntelua liikkeellä ollessa myös yhteyden vaihdellessa. Telegram ja laite voivat rajoittaa sovelluksen toimintaa näytön ollessa lukittuna.
-
-> Tämä on suunniteltu malli. Ennen julkaisua sovelluksen käyttöliittymä kertoo käytettävissä olevat toiminnot.
+ΨTunes tallentaa hyödyllisiä äänijaksoja laitteelle, jotta aloitettua kuuntelua voi jatkaa mahdollisimman sujuvasti.
 
 ## Tavallinen kuuntelu {#regular-listening}
 
-Selaimen lyhyt äänipuskuri voi kattaa pieniä katkoksia, mutta ei takaa minuuttien varaa. Androidin Telegram-kokeissa suora natiivi toisto jatkui lukitulla näytöllä, kun taas hallittu esilataus kulutti varansa loppuun. Kokonaan tallennettu ääni toimi ilman verkkoyhteyttä. Tulokset eivät takaa samaa kaikilla laitteilla.
-
-Suunnitelmana on valmistella nykyinen ja seuraava luku normaalin toiston rinnalla silloin, kun sovellus voi ladata. Kirjaa vaihdettaessa väliaikaisia tietoja voidaan vapauttaa. Taustalataus ei ole taattu, ja kuuntelu voi keskeytyä, jos tarvittavaa ääntä ei ole tallennettu.
+Sovellusta käytettäessä ΨTunes valmistelee nykyistä ja seuraavaa lukua. Toistopalkin läpikuultava osa näyttää tallennetut jaksot; vihreä kuvake tarkoittaa valmista lukua, liikkuva nuoli latausta. Toisto voi pysähtyä, jos ääntä ei ole tallennettu: Telegram ja laite voivat rajoittaa taustalatauksia näytön ollessa lukittuna.
 
 ## Miksi ladata kirja offline-kuuntelua varten? {#offline-download}
 
-Ennen matkaa yhden valitun äänikirjan voi valmistella kokonaan laitteelle. Latauksen valmistuttua jo avattu soitin voi käyttää tallennettua ääntä tarvitsematta hakea jokaista osaa verkosta.
+Oletko lähdössä matkalle, kävelylle, pyöräretkelle tai polkujuoksulle? Tai haluatko kuunnella yhteyden laadusta riippumatta? Kirjastostasi voi kerrallaan ladata yhden valitun äänikirjan kokonaan laitteelle. Tämä auttaa myös alueilla, joilla internetyhteys on epävakaa tai rajoitettu, kuten Venäjällä tai Iranissa.
 
-Suunniteltu soitin näyttää edistymisen ja valmiustilan, ja kirjastossa näkyy vihreä kuvake. Vaihto toiseen offline-kirjaan edellyttää vahvistusta. Edellinen kirja pysyy kirjastossa normaalien käyttöoikeuksien mukaisesti; tallennetut tärkeät kohdat voivat säilyä.
+1. Avaa soitin ja napauta kelauspainikkeen vieressä olevaa latauskuvaketta.
+2. Aloita lataus. Ympyrä näyttää prosentit ja sen alla näkyy ladattu tietomäärä.
+3. Odota valmiusilmoitusta ja vihreää kuvaketta. Kirja merkitään myös kirjastossa.
 
-Lataus kuluttaa tiedonsiirtoa ja tallennustilaa. Viimeistele lataus ennen yhteyden katkeamista. Selain voi vapauttaa paikallista tilaa, ja kuunteluoikeudet ovat edelleen voimassa. Koko minisovelluksen avaamista offline-tilassa tai tekstin offline-lukua ei luvata. Jo avatussa soittimessa kirjanmerkit ja kuuntelukohta on tarkoitus tallentaa paikallisesti ja synkronoida yhteyden palattua.
+Voit keskeyttää latauksen ja jatkaa tallennetuista tiedoista. Latausikkunan sulkeminen ei itsessään pysäytä latausta. Toisen kirjan lataaminen vaatii vaihdon vahvistamisen; edellinen kirja pysyy kirjastossa tavallisin käyttöehdoin.
+
+!!! info "Ennen matkaa"
+    Viimeistele lataus internetyhteydellä ja avaa soitin ennen peittoalueelta poistumista. Pidä ΨTunes mahdollisuuksien mukaan auki ja näyttö lukitsemattomana latauksen aikana.
+
+    Minisovelluksen avaamiseen tarvitaan edelleen internet. Offline-lataus auttaa jatkamaan kuuntelua jo avatussa soittimessa; se ei mahdollista koko sovelluksen offline-käynnistystä tai tekstin offline-lukua.
+
+Lataus kuluttaa tiedonsiirtoa ja tallennustilaa, ja selain voi vapauttaa paikallisia tietoja. Kuunteluoikeudet pysyvät voimassa.
 
 ## Tärkeät kohdat {#anchor-points}
 
-Kirjojen ja lukujen alut, lukujen loput, kirjanmerkit ja viimeisin kuuntelukohta toimivat valmisteltuina viitekohtina. Päällekkäiset äänitiedot käytetään uudelleen. Kirjanmerkki ei anna kuunteluoikeutta.
+ΨTunes valmistelee kirjan ja lukujen alut, lukujen loput sekä kirjanmerkkien ja viimeisen kuuntelukohdan ympäristöt. Tallennettu ääni helpottaa aloittamista, taaksepäin kelaamista ja palaamista. Kirjanmerkit ja kuuntelukohta tallennetaan avatussa soittimessa paikallisesti ja synkronoidaan yhteyden palatessa käyttöoikeuksien puitteissa.
 
-[Soittimen ja kirjanmerkkien käyttö](listening.md)
+[Kuuntelu ja kirjanmerkit](listening.md)

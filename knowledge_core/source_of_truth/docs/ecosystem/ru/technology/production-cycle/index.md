@@ -231,3 +231,5 @@ Release Fixation отвечает за момент, когда результа
 - [Release Fixation Standard](release-fixation-standard.md) — стандарт фиксации версии проекта.
 - [Версионность: процесс и стандарт](../versioning.md) — правила номеров версий и пересмотра документов.
 - [Development & Deployment Standard](development-deployment-standard.md) — два маршрута поставки, окружения, артефакты и единый механизм развёртывания.
+
+- [Local Visual Development](local-visual-development.md) — практическое руководство по управляемым локальным визуальным стендам.

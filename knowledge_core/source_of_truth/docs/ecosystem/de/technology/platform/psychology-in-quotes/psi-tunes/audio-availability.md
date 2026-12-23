@@ -8,26 +8,31 @@ translation_of: /ru/technology/platform/psychology-in-quotes/psi-tunes/audio-ava
 
 [← Anhören und Lesezeichen](listening.md)
 
-Ziel ist es, eine begonnene Wiedergabe unterwegs auch bei wechselnder Verbindung fortzusetzen. Telegram und das Gerät können bei gesperrtem Bildschirm die App-Aktivität einschränken.
-
-> Dies ist das geplante Modell. Bis zur Veröffentlichung bestimmt die App-Oberfläche, welche Aktionen verfügbar sind.
+ΨTunes speichert wichtige Audioabschnitte auf Ihrem Gerät, um eine begonnene Wiedergabe möglichst fortzusetzen.
 
 ## Normales Anhören {#regular-listening}
 
-Der kurze Medienpuffer kann kleine Unterbrechungen überbrücken, garantiert aber keine Minutenreserve. In unseren Android-Telegram-Tests lief die direkte native Wiedergabe bei gesperrtem Bildschirm weiter; die gesteuerte Vorladung erschöpfte ihren Vorrat. Vollständig gespeichertes Audio ließ sich ohne Netz abspielen. Diese Ergebnisse gelten nicht garantiert für jedes Gerät.
-
-Geplant ist die Vorbereitung des aktuellen und nächsten Kapitels parallel zur normalen Wiedergabe, sofern die App laden kann. Beim Buchwechsel können temporäre Daten freigegeben werden. Nachladen im Hintergrund ist nicht garantiert; ohne gespeicherte Daten kann die Wiedergabe stoppen.
+Bei der Nutzung bereitet ΨTunes das aktuelle und nächste Kapitel vor. Die halbtransparente Spur zeigt gespeicherte Abschnitte; ein grünes Symbol zeigt ein vollständiges Kapitel an, ein bewegter Pfeil den laufenden Download. Fehlen Daten, kann die Wiedergabe stoppen: Telegram und das Gerät können bei gesperrtem Bildschirm Hintergrunddownloads einschränken.
 
 ## Warum ein Buch offline herunterladen? {#offline-download}
 
-Vor einer Reise lässt sich ein ausgewähltes Hörbuch vollständig auf dem Gerät vorbereiten. Nach Abschluss kann der bereits geöffnete Player gespeichertes Audio ohne neue Netzabfragen pro Fragment nutzen.
+Planen Sie eine Reise, einen Spaziergang, eine Radtour oder einen Geländelauf? Oder möchten Sie unabhängig von der Verbindungsqualität hören? Ein ausgewähltes Hörbuch Ihrer Bibliothek kann jeweils vollständig auf dem Gerät gespeichert werden. Das hilft auch in Regionen mit instabilem oder eingeschränktem Internetzugang, etwa Russland oder Iran.
 
-Geplant sind Fortschrittsanzeige und Bereitschaftsstatus im Player sowie ein grünes Symbol in der Bibliothek. Der Wechsel zu einem anderen offline gespeicherten Buch erfordert eine Bestätigung. Das bisherige Buch bleibt gemäß den normalen Zugangsbedingungen in der Bibliothek; wichtige gespeicherte Stellen können erhalten bleiben.
+1. Öffnen Sie den Player und tippen Sie auf das Downloadsymbol neben der Rückspultaste.
+2. Starten Sie den Download. Der Kreis zeigt den Prozentsatz, darunter die heruntergeladene Datenmenge.
+3. Warten Sie auf den Abschlussstatus und das grüne Symbol. Auch in der Bibliothek wird das Buch markiert.
 
-Downloads benötigen Datenvolumen und Speicherplatz. Vor dem Verlust der Verbindung abschließen; der Browser kann Speicher freigeben. Hörrechte gelten weiterhin. Weder der Offline-Start der gesamten Mini-App noch Offline-Lesen wird zugesagt. Lesezeichen und Hörposition sollen im bereits geöffneten Player lokal gespeichert und später synchronisiert werden.
+Der Download lässt sich pausieren und mit den gespeicherten Daten fortsetzen. Das Schließen des Fensters allein beendet ihn nicht. Beim Download eines anderen Buches bestätigen Sie den Austausch; das bisherige Buch bleibt gemäß den normalen Zugangsbedingungen in Ihrer Bibliothek.
+
+!!! info "Vor der Reise"
+    Schließen Sie den Download mit Internetverbindung ab und öffnen Sie den Player, bevor Sie den Empfangsbereich verlassen. Lassen Sie ΨTunes während des Downloads möglichst geöffnet und den Bildschirm entsperrt.
+
+    Zum Öffnen der Mini-App benötigen Sie weiterhin Internet. Der Offline-Download dient der Fortsetzung im bereits geöffneten Player, nicht dem Offline-Start der gesamten App oder dem Lesen von Texten ohne Netz.
+
+Downloads verbrauchen Datenvolumen und Speicherplatz; der Browser kann lokale Daten freigeben. Hörrechte gelten weiterhin.
 
 ## Wichtige Stellen {#anchor-points}
 
-Buch- und Kapitelanfänge, Kapitelenden, Lesezeichen und die letzte Hörposition dienen als vorbereitete Bezugspunkte. Überlappende Audiodaten werden wiederverwendet; ein Lesezeichen gewährt kein Hörrecht.
+ΨTunes bereitet Buch- und Kapitelanfänge, Kapitelenden und Bereiche um Lesezeichen und die letzte Hörposition vor. Gespeichertes Audio erleichtert Start, Zurückspulen und Rückkehr. Lesezeichen und Hörposition werden im geöffneten Player lokal gespeichert und bei erneuter Verbindung im Rahmen Ihrer Rechte synchronisiert.
 
-[Player und Lesezeichen verwenden](listening.md)
+[Anhören und Lesezeichen](listening.md)

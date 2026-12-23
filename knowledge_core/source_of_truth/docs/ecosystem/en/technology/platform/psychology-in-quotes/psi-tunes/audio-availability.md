@@ -8,26 +8,31 @@ translation_of: /ru/technology/platform/psychology-in-quotes/psi-tunes/audio-ava
 
 [← Listening and bookmarks](listening.md)
 
-The goal is to keep an already started listening session going when you travel and your connection changes. Telegram and your device may limit app activity when the screen is locked.
-
-> This is the planned ΨTunes model. Until release, the available actions are determined by the app interface.
+ΨTunes saves useful audio on your device to help keep an already started listening session going.
 
 ## Regular listening {#regular-listening}
 
-A browser's short media buffer can cover brief interruptions, but it does not guarantee minutes of audio. In our Android Telegram trials, direct native audio kept playing with the screen locked, while controlled preloading ran out of its reserve. Fully saved audio played without a connection. These results are not a guarantee for every device.
-
-The planned approach combines normal playback with preparation of the current and next chapter whenever the app can download. Temporary data may be released when switching books. Background replenishment is not guaranteed; playback may stop if uncovered audio is needed offline.
+While you use the app, ΨTunes prepares the current and next chapter. The translucent playback track shows saved sections; a green icon means the current chapter is fully prepared, and a moving arrow indicates downloading. Playback may stop if required audio is not saved: Telegram and your device can restrict background downloads when locked.
 
 ## Why download a book for offline listening? {#offline-download}
 
-Before a journey, download one selected audiobook to prepare its audio on your device. Once the download is complete, the already open player can use the saved audio rather than request each fragment online.
+Going on a trip, a walk, a bike ride or a trail run? Or simply want to listen regardless of connection quality? One selected audiobook in your library can be fully downloaded to your device at a time. This is also useful in areas with unreliable or restricted internet access, such as Russia or Iran.
 
-The planned player shows download progress and a ready status; the library marks the downloaded book with a green icon. Replacing it with another book requires confirmation. The previous book remains in your library under normal access conditions, and important saved locations may remain.
+1. Open the book's player and tap the download icon next to rewind.
+2. Tap **Download**. The circle shows the percentage, with the amount downloaded below.
+3. Wait for the downloaded-book status and green indicator. The book will also have a green download icon in your library.
 
-Downloads use data and device storage. Finish before losing connectivity. The browser may reclaim local storage, and listening rights still apply. This is not a promise of opening the whole mini app offline or reading text offline. The already open player is intended to keep bookmarks and progress locally and sync them when connectivity returns.
+You can pause and resume without losing the saved data. Closing the download window does not itself stop it. To download another book, confirm the replacement; the previous book remains in your library under normal access conditions.
+
+!!! info "Before travelling"
+    Finish downloading while connected and open the player before leaving coverage. While downloading, try to keep ΨTunes open and the screen unlocked.
+
+    Internet access is still required to open the mini app. Offline downloading is for continuing playback in an already open player, not launching the entire app or reading text offline.
+
+Downloads use data and device storage; the browser may reclaim local data. Listening rights continue to apply.
 
 ## Important locations {#anchor-points}
 
-Book and chapter starts, chapter ends, bookmarks and the latest position are prepared as reference points to help start or return to listening. Saved audio is reused across overlapping needs; a bookmark does not grant audio access.
+ΨTunes prepares book and chapter starts, chapter ends, and audio around bookmarks and your last position. Saved audio helps you start, rewind or return to an important moment more quickly. Bookmarks and progress in the open player are saved locally and synced when connectivity returns, within your access rights.
 
-[Using the player and bookmarks](listening.md)
+[Listening and bookmarks](listening.md)
