@@ -40,3 +40,5 @@ During active playback the client tries to buffer a limited amount of upcoming a
 A message about the **audio service** being unavailable does not necessarily mean the device has no internet. A request to press **Play** can indicate that the browser requires a user gesture. Access expiry is separate from connection errors; bookmarks and progress stay associated with the edition. Your available options are shown in the product.
 
 [Import](import.md) · [Podcasts](podcasts.md)
+
+[Why ΨTunes prepares audio and why download a book](audio-availability.md).

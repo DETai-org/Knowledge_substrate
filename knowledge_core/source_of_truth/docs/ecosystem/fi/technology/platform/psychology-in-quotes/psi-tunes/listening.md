@@ -40,3 +40,5 @@ Kuuntelun aikana sovellus pyrkii lataamaan rajallisen määrän tulevaa ääntä
 **Äänipalvelun** häiriö ei välttämättä tarkoita, ettei laitteessa ole internetiä. **Play**-kehotus voi johtua selaimen vaatimasta käyttäjän toimesta. Päättynyt kuunteluoikeus on eri asia; kuuntelukohta ja kirjanmerkit säilyvät versioon liitettyinä.
 
 [Tuonti](import.md) · [Podcastit](podcasts.md)
+
+[Miksi ΨTunes valmistelee ääntä ja miksi kirja kannattaa ladata](audio-availability.md).

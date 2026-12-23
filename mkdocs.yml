@@ -1211,6 +1211,7 @@ nav:
     - Work Model: ru/technology/production-cycle/work-model.md
     - Release Fixation Standard: ru/technology/production-cycle/release-fixation-standard.md
     - Development & Deployment Standard: ru/technology/production-cycle/development-deployment-standard.md
+    - Local Visual Development: ru/technology/production-cycle/local-visual-development.md
   - Почему стандарты U.L.I. важны: ru/technology/why-uli-standards-matter.md
   - Стандарты:
     - Обзор: ru/technology/standards/index.md
@@ -1258,6 +1259,7 @@ nav:
       - ΨTunes:
         - Обзор: ru/technology/platform/psychology-in-quotes/psi-tunes/index.md
         - Прослушивание и закладки: ru/technology/platform/psychology-in-quotes/psi-tunes/listening.md
+        - Доступность аудио: ru/technology/platform/psychology-in-quotes/psi-tunes/audio-availability.md
         - Добавление материала: ru/technology/platform/psychology-in-quotes/psi-tunes/import.md
         - Подкасты: ru/technology/platform/psychology-in-quotes/psi-tunes/podcasts.md
     - Storytelling:
