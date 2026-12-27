@@ -1,6 +1,8 @@
 ---
 title: Спецификация callout-блоков (Obsidian → Material for MkDocs)
 date_ymd: 2026-03-14
+descriptive:
+  id: knowledge-callouts-spec
 ---
 
 # Спецификация callout-блоков (Obsidian → Material for MkDocs)
